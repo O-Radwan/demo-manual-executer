@@ -1,0 +1,189 @@
+﻿Diagnose log at 2026-12-03T11:26:50Z
+
+AppPath: C:\Program Files\Git\mingw64\bin\git-credential-manager.exe
+InstallDir: C:\Program Files\Git\mingw64\bin\
+Version: 2.6.1+786ab03440ddc82e807a97c0e540f5247e44cec6
+
+------------
+Diagnostic: Environment
+Skipped: False
+Success: True
+Exception: None
+Log:
+OSType: Windows
+OSVersion: 10.0 (build 26100)
+Reading environment variables... OK
+ Variables:
+HOMEPATH=\Users\AbdallahO1
+DriverData=C:\Windows\System32\Drivers\DriverData
+COMPUTERNAME=ITPF3998M7R
+UATDATA=C:\windows\CCM\UATData\D9F8C395-CAB8-491d-B8AC-179A1FE1BE77
+GIT_TRACE2_PARENT_SID=38df2309-5ff1-4e6c-be9e-510c3edf4407
+CommonProgramFiles(x86)=C:\Program Files (x86)\Common Files
+OneDrive=C:\Users\AbdallahO1\OneDrive
+SESSIONNAME=Console
+SAPLOGON_INI_FILE=C:\Windows\saplogon.ini
+PROCESSOR_REVISION=8c01
+PATHEXT=.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC;.PY;.PYW;.CPL
+HTTPS_PROXY=http://10.230.233.30:5110
+TEMP=C:\Users\ABDALL~1\AppData\Local\Temp
+LOCALAPPDATA=C:\Users\AbdallahO1\AppData\Local
+MSYSTEM=MINGW64
+TERM=xterm-256color
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 140 Stepping 1, GenuineIntel
+COLORTERM=truecolor
+USERDNSDOMAIN=INTERNAL.EG.VODAFONE.COM
+USERDOMAIN=VF-EGYPT
+ProgramFiles(x86)=C:\Program Files (x86)
+Path=C:/Program Files/Git/mingw64/libexec/git-core;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\AbdallahO1\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Program Files\Python312\Scripts\;C:\Program Files\Python312\;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Users\v19asafwat\AppData\Roaming\nvm;C:\Program Files\nodejs;C:\ProgramData\chocolatey\bin;C:\Program Files\WindowsPowerShell\Scripts;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\TortoiseGit\bin;C:\Users\AbdallahO1\AppData\Local\Microsoft\WindowsApps;D:\apache-maven-3.9.16-bin\apache-maven-3.9.16\bin;C:\Users\AbdallahO1\AppData\Local\Microsoft\WinGet\Packages\GitHub.cli_Microsoft.Winget.Source_8wekyb3d8bbwe\bin;C:\Users\AbdallahO1\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\AbdallahO1\AppData\Local\GitHubCopilotCLI\;C:\Users\AbdallahO1\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim
+PROCESSOR_LEVEL=6
+NUMBER_OF_PROCESSORS=8
+TMPDIR=C:\Users\ABDALL~1\AppData\Local\Temp
+CommonProgramFiles=C:\Program Files (x86)\Common Files
+PSModulePath=C:\Users\AbdallahO1\Documents\WindowsPowerShell\Modules;C:\Program Files\WindowsPowerShell\Modules;C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules;C:\Program Files (x86)\Microsoft Azure Information Protection\Powershell
+PUBLIC=C:\Users\Public
+HTTP_PROXY=http://10.230.233.30:5110
+EFC_13292_1592913036=1
+TMP=C:\Users\ABDALL~1\AppData\Local\Temp
+USERPROFILE=C:\Users\AbdallahO1
+PLINK_PROTOCOL=ssh
+MAVEN_HOME=D:\apache-maven-3.9.16-bin\apache-maven-3.9.16
+ProgramFiles=C:\Program Files (x86)
+ChocolateyInstall=C:\ProgramData\chocolatey
+ProgramW6432=C:\Program Files
+NVM_SYMLINK=C:\Program Files\nodejs
+NVM_HOME=C:\Users\v19asafwat\AppData\Roaming\nvm
+HOME=C:\Users\AbdallahO1
+LC_CTYPE=C.UTF-8
+CommonProgramW6432=C:\Program Files\Common Files
+ZES_ENABLE_SYSMAN=1
+LOGONSERVER=\\SVWIDCG06
+GIT_EXEC_PATH=C:/Program Files/Git/mingw64/libexec/git-core
+SystemRoot=C:\WINDOWS
+ProgramData=C:\ProgramData
+USERDOMAIN_ROAMINGPROFILE=VF-EGYPT
+APPDATA=C:\Users\AbdallahO1\AppData\Roaming
+HOMEDRIVE=C:
+EFC_13292_4126798990=0
+USERNAME=AbdallahO1
+PROCESSOR_ARCHITEW6432=AMD64
+PROCESSOR_ARCHITECTURE=x86
+OS=Windows_NT
+ComSpec=C:\WINDOWS\system32\cmd.exe
+SystemDrive=C:
+windir=C:\WINDOWS
+ALLUSERSPROFILE=C:\ProgramData
+
+
+------------
+Diagnostic: File system
+Skipped: False
+Success: True
+Exception: None
+Log:
+Temporary directory is 'C:\Users\AbdallahO1\AppData\Local\Temp\'...
+Checking basic file I/O...
+Writing to temporary file 'C:\Users\AbdallahO1\AppData\Local\Temp\8c344fd78961d66c65891f7f'... OK
+Reading from temporary file 'C:\Users\AbdallahO1\AppData\Local\Temp\8c344fd78961d66c65891f7f'... OK
+Deleting temporary file 'C:\Users\AbdallahO1\AppData\Local\Temp\8c344fd78961d66c65891f7f'... OK
+Testing IFileSystem instance...
+UserHomePath: C:\Users\AbdallahO1
+UserDataDirectoryPath: C:\Users\AbdallahO1\.gcm
+GetCurrentDirectory(): D:\jjjj
+
+------------
+Diagnostic: Networking
+Skipped: False
+Success: True
+Exception: None
+Log:
+Checking networking and HTTP stack...
+Creating HTTP client... OK
+IsNetworkAvailable: True
+Sending HEAD request to http://example.com...Sending HEAD request to https://example.com... OK
+ OK
+Acquiring free TCP port... OK
+Testing local HTTP loopback connections...
+Creating new HTTP listener for http://localhost:64952/... OK
+Waiting for loopback connection... OK
+Writing response... OK
+Waiting for response data... OK
+Loopback connection data OK
+
+------------
+Diagnostic: Git
+Skipped: False
+Success: True
+Exception: None
+Log:
+Getting Git version... OK
+Git version is '2.51.2.windows.1'
+Locating current repository...Git repository at 'D:/jjjj/.git'
+ OK
+Listing all Git configuration... OK
+Git configuration:
+file:C:/Program Files/Git/etc/gitconfig	credential.helper=manager
+file:C:/Program Files/Git/etc/gitconfig	diff.astextplain.textconv=astextplain
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.clean=git-lfs clean -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.smudge=git-lfs smudge -- %f
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.process=git-lfs filter-process
+file:C:/Program Files/Git/etc/gitconfig	filter.lfs.required=true
+file:C:/Program Files/Git/etc/gitconfig	http.sslbackend=schannel
+file:C:/Program Files/Git/etc/gitconfig	core.autocrlf=true
+file:C:/Program Files/Git/etc/gitconfig	core.fscache=true
+file:C:/Program Files/Git/etc/gitconfig	core.symlinks=false
+file:C:/Program Files/Git/etc/gitconfig	pull.rebase=false
+file:C:/Program Files/Git/etc/gitconfig	credential.https://dev.azure.com.usehttppath=true
+file:C:/Program Files/Git/etc/gitconfig	init.defaultbranch=master
+file:C:/Users/AbdallahO1/.gitconfig	credential.https://10.72.82.31.provider=generic
+file:C:/Users/AbdallahO1/.gitconfig	safe.directory=D:/CEHNew/customer-engagement-hub
+file:C:/Users/AbdallahO1/.gitconfig	credential.https://git.vf-eg.internal.vodafone.com.provider=generic
+file:C:/Users/AbdallahO1/.gitconfig	user.name=AbdallahO1
+file:C:/Users/AbdallahO1/.gitconfig	user.email=omnia.abdallah@vodafone.com.eg
+file:C:/Users/AbdallahO1/.gitconfig	credential.helper=
+file:C:/Users/AbdallahO1/.gitconfig	credential.helper=C:/Program\ Files/Git/mingw64/bin/git-credential-manager.exe
+file:.git/config	core.repositoryformatversion=0
+file:.git/config	core.filemode=false
+file:.git/config	core.bare=false
+file:.git/config	core.logallrefupdates=true
+file:.git/config	core.symlinks=false
+file:.git/config	core.ignorecase=true
+file:.git/config	remote.origin.url=https://git.vf-eg.internal.vodafone.com/waterfall_automation_framwork/demo-manual-executer.git
+file:.git/config	remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+
+
+------------
+Diagnostic: Credential storage
+Skipped: False
+Success: True
+Exception: None
+Log:
+ICredentialStore instance is of type: CredentialStore
+Writing test credential... OK
+Reading test credential... OK
+Deleting test credential... OK
+
+------------
+Diagnostic: Microsoft authentication (AAD/MSA)
+Skipped: False
+Success: True
+Exception: None
+Log:
+Broker is not enabled.
+Flow type is: Auto
+Gathering MSAL token cache data... OK
+CacheDirectory: C:\Users\AbdallahO1\AppData\Local\.IdentityService
+CacheFileName: msal.cache
+CacheFilePath: C:\Users\AbdallahO1\AppData\Local\.IdentityService\msal.cache
+Creating cache helper... OK
+Verifying MSAL token cache persistence... OK
+
+------------
+Diagnostic: GitHub API
+Skipped: False
+Success: True
+Exception: None
+Log:
+Using 'https://github.com/' as API target.
+Querying '/meta' endpoint... OK
+

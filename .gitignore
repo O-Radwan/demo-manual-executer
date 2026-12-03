@@ -6,3 +6,6 @@
 executions/*
 !executions/README.md
 test/.auth/
+
+# Subprojects
+demo-manual-executer/
