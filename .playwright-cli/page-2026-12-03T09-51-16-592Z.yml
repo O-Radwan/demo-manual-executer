@@ -1,0 +1,121 @@
+- generic [ref=e2]:
+  - generic [ref=e25]:
+    - generic [ref=e26] [cursor=pointer]
+    - generic [ref=e29]:
+      - img [ref=e30] [cursor=pointer]
+      - generic [ref=e31]:
+        - heading "Vodafone" [level=4] [ref=e32]
+        - generic [ref=e33]: Customer Care
+    - generic [ref=e34]: 
+    - generic [ref=e40]:
+      - generic [ref=e41]:
+        - generic [ref=e43] [cursor=pointer]:
+          - generic [ref=e44]: 
+          - generic [ref=e45]: 
+          - generic [ref=e46]: Customer Care
+        - region "  Customer Care" [ref=e47]:
+          - tree [ref=e49]:
+            - listitem [ref=e50]:
+              - treeitem "Balance Dispute" [ref=e51] [cursor=pointer]
+            - listitem [ref=e53]:
+              - treeitem "Account History" [ref=e54] [cursor=pointer]
+            - listitem [ref=e56]:
+              - treeitem "Language" [ref=e57] [cursor=pointer]
+            - listitem [ref=e59]:
+              - treeitem "Notepad" [ref=e60] [cursor=pointer]
+            - listitem [ref=e62]:
+              - treeitem "Service Class" [ref=e63] [cursor=pointer]
+            - listitem [ref=e65]:
+              - treeitem "Advanced" [ref=e66] [cursor=pointer]
+            - listitem [ref=e68]:
+              - treeitem "Voucherless Refill" [ref=e69] [cursor=pointer]
+            - listitem [ref=e71]:
+              - treeitem "Scratch Cards" [ref=e72] [cursor=pointer]
+            - listitem [ref=e74]:
+              - treeitem "Usage Counter" [ref=e75] [cursor=pointer]
+            - listitem [ref=e77]:
+              - treeitem "Products View" [ref=e78] [cursor=pointer]
+            - listitem [ref=e80]:
+              - treeitem "PAM Information" [ref=e81] [cursor=pointer]
+            - listitem [ref=e83]:
+              - treeitem "Customer Balances" [ref=e84] [cursor=pointer]
+            - listitem [ref=e86]:
+              - treeitem "Offers" [ref=e87] [cursor=pointer]
+            - listitem [ref=e89]:
+              - treeitem "Barring" [ref=e90] [cursor=pointer]
+            - listitem [ref=e92]:
+              - treeitem "Family and Friends" [ref=e93] [cursor=pointer]
+            - listitem [ref=e95]:
+              - treeitem "Communities" [ref=e96] [cursor=pointer]
+            - listitem [ref=e98]:
+              - treeitem "Prepaid VBP" [ref=e99] [cursor=pointer]
+            - listitem [ref=e101]:
+              - treeitem "Account Group" [ref=e102] [cursor=pointer]
+            - listitem [ref=e104]:
+              - treeitem "Service Offering" [ref=e105] [cursor=pointer]
+            - listitem [ref=e107]:
+              - treeitem "Subscriber Admin" [ref=e108] [cursor=pointer]
+            - listitem [ref=e110]:
+              - treeitem "Super Flex View" [ref=e111] [cursor=pointer]
+            - listitem [ref=e113]:
+              - treeitem "Customer Dynamic Pages" [ref=e114] [cursor=pointer]
+      - generic [ref=e116]:
+        - generic [ref=e118] [cursor=pointer]:
+          - generic [ref=e119]: 
+          - generic [ref=e120]: 
+          - generic [ref=e121]: Administrators
+        - region "  Administrators" [ref=e122]:
+          - tree [ref=e124]:
+            - listitem [ref=e125]:
+              - treeitem "Service Classes" [ref=e126] [cursor=pointer]
+            - listitem [ref=e128]:
+              - treeitem "Admin Dynamic Page" [ref=e129] [cursor=pointer]
+            - listitem [ref=e131]:
+              - treeitem "Es2alny Marquee" [ref=e132] [cursor=pointer]
+            - listitem [ref=e134]:
+              - treeitem "Batch Installation" [ref=e135] [cursor=pointer]
+            - listitem [ref=e137]:
+              - treeitem "Account Group Bits Description" [ref=e138] [cursor=pointer]
+            - listitem [ref=e140]:
+              - treeitem "Extract Profile Features" [ref=e141] [cursor=pointer]
+            - listitem [ref=e143]:
+              - treeitem "Footprint Report" [ref=e144] [cursor=pointer]
+            - listitem [ref=e146]:
+              - treeitem "Locking Adminstration" [ref=e147] [cursor=pointer]
+            - listitem [ref=e149]:
+              - treeitem "Family and Friends plans" [ref=e150] [cursor=pointer]
+            - listitem [ref=e152]:
+              - treeitem "Account Groups" [ref=e153] [cursor=pointer]
+            - listitem [ref=e155]:
+              - treeitem "SMS Templates" [ref=e156] [cursor=pointer]
+      - generic [ref=e158]:
+        - generic [ref=e160] [cursor=pointer]:
+          - generic [ref=e161]: 
+          - generic [ref=e162]: 
+          - generic [ref=e163]: DSS Reports
+        - region "  DSS Reports" [ref=e164]:
+          - generic:
+            - tree
+  - generic [ref=e3]:
+    - generic [ref=e165]:
+      - generic [ref=e170]:
+        - text: "New CCAT:"
+        - strong [ref=e171]: ⚠️ Testing Zone ⚠️
+      - generic [ref=e172]:
+        - paragraph [ref=e205]: 11:51 AM Thu, 03 December
+        - generic [ref=e174]: v1.3.12.x
+        - generic [ref=e178]:
+          - generic [ref=e179] [cursor=pointer]
+          - generic [ref=e182]: "1"
+        - generic [ref=e183]:
+          - generic [ref=e184] [cursor=pointer]
+          - generic [ref=e186]:
+            - generic [ref=e187]: AbdallahO1
+            - generic [ref=e188]: Development Testing Team
+    - generic [ref=e193]:
+      - generic [ref=e194]: Welcome Back,
+      - generic [ref=e195]: Find Subscriber
+      - generic [ref=e196]: Enter subscriber number
+      - generic [ref=e197]:
+        - textbox "Search.." [active] [ref=e199]
+        - generic [ref=e200]: "*Required"

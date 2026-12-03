@@ -1,0 +1,20 @@
+[    4854ms] [LOG] false @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    4857ms] [LOG] request $e @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    4859ms] [LOG] %c[GET] %c[assets/app.config.json] font-weight: 600;color:#ae2727 font-weight: 600; {url: ./assets/app.config.json, body: Object, reportProgress: false, withCredentials: false, responseType: json} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    4949ms] [LOG] %c[GET] %c[/ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/assets/app.config.json] font-weight: 600;color:#27ae60 font-weight: 600; {headers: F, status: 200, statusText: OK, url: https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/assets/app.config.json, ok: true} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    4960ms] [LOG] this.isopenedNav :  undefined @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    4961ms] [LOG] this.isopened :  true @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    4961ms] [LOG] this.isopenedNav :  true @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    4962ms] [LOG] this.isopened :  true @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    4962ms] [LOG] undefined @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    4964ms] [LOG] gift number:  0 @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    5212ms] [LOG] event.url /login @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    5214ms] [LOG] this.isopenedNav :  true @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    5215ms] [LOG] this.isopened :  true @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    5215ms] [LOG] undefined @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    5223ms] [LOG] request $e @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    5223ms] [LOG] %c[GET] %c[/gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/configurations/sso] font-weight: 600;color:#ae2727 font-weight: 600; {url: https://gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/configurations/sso, body: Object, reportProgress: false, withCredentials: false, responseType: json} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    5432ms] [LOG] %c[GET] %c[/gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/configurations/sso] font-weight: 600;color:#27ae60 font-weight: 600; {headers: F, status: 200, statusText: OK, url: https://gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/configurations/sso, ok: true} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    5442ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ https://localhost:6201/userinfo:1
+[    5454ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:6201/userinfo:1
+[    5649ms] [LOG] [INFO] User info fetched successfully {@timestamp: 2026-12-02T20:05:51.116Z, level: INFO, message: User info fetched successfully, component: LoginComponent, userId: null} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1

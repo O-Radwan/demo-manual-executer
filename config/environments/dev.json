@@ -1,0 +1,11 @@
+{
+  "portalUrl": "https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/login",
+  "defaults": {
+    "User":{"env": "CCAT_USER_NAME"},
+    "password": {"env": "CCAT_PASSWORD"},
+    "msisidn": {"env": "CCAT_MSISIDN"},
+    "UssdUser": {"env": "USSD_USER"},
+    "USSD_SHORTCODE": {"env": "USSD_SHORTCODE"}   
+  }
+}
+ 

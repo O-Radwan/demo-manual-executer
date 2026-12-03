@@ -1,0 +1,237 @@
+- generic [ref=e2]:
+  - generic [ref=e25]:
+    - generic [ref=e26] [cursor=pointer]
+    - generic [ref=e29]:
+      - img [ref=e30] [cursor=pointer]
+      - generic [ref=e31]:
+        - heading "Vodafone" [level=4] [ref=e32]
+        - generic [ref=e33]: Customer Care
+    - generic [ref=e34]: 
+    - generic [ref=e40]:
+      - generic [ref=e41]:
+        - generic [ref=e43] [cursor=pointer]:
+          - generic [ref=e44]: 
+          - generic [ref=e45]: 
+          - generic [ref=e46]: Customer Care
+        - region "  Customer Care" [ref=e369]:
+          - tree [ref=e49]:
+            - listitem [ref=e50]:
+              - treeitem "Balance Dispute" [ref=e51] [cursor=pointer]
+            - listitem [ref=e53]:
+              - treeitem "Account History" [ref=e54] [cursor=pointer]
+            - listitem [ref=e56]:
+              - treeitem "Language" [ref=e57] [cursor=pointer]
+            - listitem [ref=e59]:
+              - treeitem "Notepad" [ref=e60] [cursor=pointer]
+            - listitem [ref=e62]:
+              - treeitem "Service Class" [ref=e63] [cursor=pointer]
+            - listitem [ref=e65]:
+              - treeitem "Advanced" [ref=e66] [cursor=pointer]
+            - listitem [ref=e68]:
+              - treeitem "Voucherless Refill" [ref=e69] [cursor=pointer]
+            - listitem [ref=e71]:
+              - treeitem "Scratch Cards" [ref=e72] [cursor=pointer]
+            - listitem [ref=e74]:
+              - treeitem "Usage Counter" [ref=e75] [cursor=pointer]
+            - listitem [ref=e77]:
+              - treeitem "Products View" [ref=e78] [cursor=pointer]
+            - listitem [ref=e80]:
+              - treeitem "PAM Information" [ref=e81] [cursor=pointer]
+            - listitem [ref=e83]:
+              - treeitem "Customer Balances" [expanded] [ref=e84] [cursor=pointer]
+            - listitem [ref=e86]:
+              - treeitem "Offers" [ref=e87] [cursor=pointer]
+            - listitem [ref=e89]:
+              - treeitem "Barring" [ref=e90] [cursor=pointer]
+            - listitem [ref=e92]:
+              - treeitem "Family and Friends" [ref=e93] [cursor=pointer]
+            - listitem [ref=e95]:
+              - treeitem "Communities" [ref=e96] [cursor=pointer]
+            - listitem [ref=e98]:
+              - treeitem "Prepaid VBP" [ref=e99] [cursor=pointer]
+            - listitem [ref=e101]:
+              - treeitem "Account Group" [ref=e102] [cursor=pointer]
+            - listitem [ref=e104]:
+              - treeitem "Service Offering" [ref=e105] [cursor=pointer]
+            - listitem [ref=e107]:
+              - treeitem "Subscriber Admin" [ref=e108] [cursor=pointer]
+            - listitem [ref=e110]:
+              - treeitem "Super Flex View" [ref=e111] [cursor=pointer]
+            - listitem [ref=e113]:
+              - treeitem "Customer Dynamic Pages" [ref=e114] [cursor=pointer]
+      - generic [ref=e116]:
+        - generic [ref=e118] [cursor=pointer]:
+          - generic [ref=e119]: 
+          - generic [ref=e120]: 
+          - generic [ref=e121]: Administrators
+        - region "  Administrators" [ref=e122]:
+          - tree [ref=e124]:
+            - listitem [ref=e125]:
+              - treeitem "Service Classes" [ref=e126] [cursor=pointer]
+            - listitem [ref=e128]:
+              - treeitem "Admin Dynamic Page" [ref=e129] [cursor=pointer]
+            - listitem [ref=e131]:
+              - treeitem "Es2alny Marquee" [ref=e132] [cursor=pointer]
+            - listitem [ref=e134]:
+              - treeitem "Batch Installation" [ref=e135] [cursor=pointer]
+            - listitem [ref=e137]:
+              - treeitem "Account Group Bits Description" [ref=e138] [cursor=pointer]
+            - listitem [ref=e140]:
+              - treeitem "Extract Profile Features" [ref=e141] [cursor=pointer]
+            - listitem [ref=e143]:
+              - treeitem "Footprint Report" [ref=e144] [cursor=pointer]
+            - listitem [ref=e146]:
+              - treeitem "Locking Adminstration" [ref=e147] [cursor=pointer]
+            - listitem [ref=e149]:
+              - treeitem "Family and Friends plans" [ref=e150] [cursor=pointer]
+            - listitem [ref=e152]:
+              - treeitem "Account Groups" [ref=e153] [cursor=pointer]
+            - listitem [ref=e155]:
+              - treeitem "SMS Templates" [ref=e156] [cursor=pointer]
+      - generic [ref=e158]:
+        - generic [ref=e160] [cursor=pointer]:
+          - generic [ref=e161]: 
+          - generic [ref=e162]: 
+          - generic [ref=e163]: DSS Reports
+        - region "  DSS Reports" [ref=e164]:
+          - generic:
+            - tree
+  - generic [ref=e3]:
+    - generic [ref=e165]:
+      - generic [ref=e201]:
+        - button "" [ref=e202] [cursor=pointer]
+        - button "" [ref=e204] [cursor=pointer]:
+          - generic "Search" [ref=e205]: 
+        - button "" [ref=e206] [cursor=pointer]:
+          - generic "Referesh" [ref=e207]: 
+      - generic [ref=e166]:
+        - paragraph [ref=e199]: 9:45 PM Wed, 02 December
+        - generic [ref=e168]: v1.3.12.x
+        - generic [ref=e172]:
+          - generic [ref=e173] [cursor=pointer]
+          - generic [ref=e176]: "1"
+        - generic [ref=e177]:
+          - generic [ref=e178] [cursor=pointer]
+          - generic [ref=e180]:
+            - generic [ref=e181]: AbdallahO1
+            - generic [ref=e182]: Development Testing Team
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e274]:
+          - generic [ref=e279]:
+            - generic [ref=e280]: NBA Gifts
+            - generic [ref=e281]: Eligible To The Customer
+          - heading "No Gifts Found" [level=5] [ref=e282]
+        - generic [ref=e372]:
+          - generic [ref=e373]:
+            - generic [ref=e374]: Customer Balances
+            - generic [ref=e375]:
+              - button "Submit" [disabled]
+          - generic [ref=e377]:
+            - generic [ref=e379]:
+              - generic [ref=e381] [cursor=pointer]:
+                - generic [ref=e382]:
+                  - textbox "Types *" [active]
+                - generic [ref=e525]: TST
+                - button "" [ref=e383]
+              - generic: Types *
+            - generic [ref=e386]:
+              - generic [ref=e388] [cursor=pointer]:
+                - generic [ref=e389]:
+                  - textbox "Code *"
+                - button "" [ref=e390]
+              - generic: Code *
+          - list [ref=e394]:
+            - listitem [ref=e395] [cursor=pointer]: Account Administration
+            - listitem [ref=e396] [cursor=pointer]: Dedicated Accounts
+            - listitem [ref=e397] [cursor=pointer]: Accumulators
+          - generic [ref=e403]:
+            - generic [ref=e404]:
+              - generic [ref=e406]: Balance
+              - text: "100.0"
+              - generic [ref=e407]:
+                - generic [ref=e408]: 
+                - generic [ref=e410]: Add Amount
+                - spinbutton "Write the amount here" [ref=e412]
+              - generic [ref=e413]:
+                - generic [ref=e414]: 
+                - generic [ref=e416]: Subtract Amount
+                - spinbutton "Write the amount here" [ref=e418]
+            - generic [ref=e419]:
+              - generic [ref=e420]:
+                - generic [ref=e422]:
+                  - generic [ref=e423]:
+                    - switch
+                  - generic [ref=e424] [cursor=pointer]
+                - generic [ref=e425]: Send SMS
+              - generic [ref=e426]:
+                - generic [ref=e427]:
+                  - generic [ref=e428]: Supervision Fee Expiry Date
+                  - generic [ref=e429]: 31/12/2037
+                - generic [ref=e430]:
+                  - generic [ref=e431]: Supervision Fee Period
+                  - generic [ref=e432]: 4047 days
+                - generic [ref=e433]:
+                  - generic [ref=e434]: Service Fee Expiry Date
+                  - generic [ref=e435]: 31/12/2037
+                - generic [ref=e436]:
+                  - generic [ref=e437]: Service Fee Period
+                  - generic [ref=e438]: 4047 days
+                - generic [ref=e439]:
+                  - generic [ref=e440]: Original service class
+                  - generic [ref=e441]: Red 600
+                - generic [ref=e442]:
+                  - generic [ref=e443]: Credit Clearance
+                  - generic [ref=e444]: 999 days (25/09/2040)
+                - generic [ref=e445]:
+                  - generic [ref=e446]: Maximum Service Fee Period
+                  - generic [ref=e447]: 999 days
+                - generic [ref=e448]:
+                  - generic [ref=e449]: Maximum Supervision Period
+                  - generic [ref=e450]: 999 days
+      - generic [ref=e212]:
+        - generic [ref=e451] [cursor=pointer]: 
+        - generic [ref=e455]:
+          - generic [ref=e456]: "1055782785"
+          - generic [ref=e462] [cursor=pointer]:
+            - tablist [ref=e463]:
+              - tab "" [selected] [ref=e464]
+            - tabpanel "" [ref=e468]:
+              - generic [ref=e469]:
+                - generic [ref=e470]: Profile Details
+                - generic [ref=e471]:
+                  - list [ref=e473]:
+                    - listitem [ref=e474]:
+                      - generic [ref=e475]: Balance
+                      - generic [ref=e476]: 100 EGP
+                    - listitem [ref=e477]:
+                      - generic [ref=e478]: Status
+                      - generic [ref=e479]: Active
+                    - listitem [ref=e480]:
+                      - generic [ref=e481]: Language
+                      - generic [ref=e482]: Arabic
+                    - listitem [ref=e483]:
+                      - generic [ref=e484]: Supervision Fee Period
+                      - generic [ref=e485]: "4047"
+                    - listitem [ref=e486]:
+                      - generic [ref=e487]: Credit Clearance
+                      - generic [ref=e488]: 999 days (25/09/2040)
+                    - listitem [ref=e489]:
+                      - generic [ref=e490]: Refill Bared Until
+                      - generic [ref=e491]: "-"
+                  - list [ref=e493]:
+                    - listitem [ref=e494]:
+                      - generic [ref=e495]: Service Class
+                      - generic [ref=e496]: Red 600
+                    - listitem [ref=e497]:
+                      - generic [ref=e498]: Barring Status
+                      - generic [ref=e499]: "-"
+                    - listitem [ref=e500]:
+                      - generic [ref=e501]: Activation Date
+                      - generic [ref=e502]: 21/07/2026
+                    - listitem [ref=e503]:
+                      - generic [ref=e504]: Service Fee Period
+                      - generic [ref=e505]: "4047"
+                    - listitem [ref=e506]:
+                      - generic [ref=e507]: Service Removal
+                      - generic [ref=e508]: 999 days (25/09/2040)

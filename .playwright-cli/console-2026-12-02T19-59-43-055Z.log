@@ -1,0 +1,90 @@
+[     367ms] [LOG] false @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     375ms] [LOG] request $e @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     376ms] [LOG] %c[GET] %c[assets/app.config.json] font-weight: 600;color:#ae2727 font-weight: 600; {url: ./assets/app.config.json, body: Object, reportProgress: false, withCredentials: false, responseType: json} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     384ms] [LOG] %c[GET] %c[/ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/assets/app.config.json] font-weight: 600;color:#27ae60 font-weight: 600; {headers: F, status: 200, statusText: OK, url: https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/assets/app.config.json, ok: true} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     387ms] [LOG] this.isopenedNav :  undefined @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     387ms] [LOG] this.isopened :  true @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     387ms] [LOG] this.isopenedNav :  true @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     387ms] [LOG] this.isopened :  true @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     387ms] [LOG] undefined @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     388ms] [LOG] APP COMPONENT MSISDN @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     388ms] [LOG] request $e @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     389ms] [LOG] %c[POST] %c[/gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/locking-administration/add] font-weight: 600;color:#ae2727 font-weight: 600; {url: https://gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/locking-administration/add, body: Object, reportProgress: false, withCredentials: false, responseType: json} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     392ms] [LOG] gift number:  0 @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     395ms] [LOG] helllo @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     396ms] [LOG] [Object, Object, Object] @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     396ms] [LOG] test @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     457ms] [LOG] request $e @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     458ms] [LOG] %c[POST] %c[/gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/marquees/get-all] font-weight: 600;color:#ae2727 font-weight: 600; {url: https://gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/marquees/get-all, body: Object, reportProgress: false, withCredentials: false, responseType: json} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     611ms] [LOG] event.url /customer-care/account-admin @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     612ms] [LOG] this.isopenedNav :  true @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     614ms] [LOG] this.isopened :  true @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     632ms] [LOG] account-admin @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     645ms] [LOG] %cdss-reports request color: red @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     646ms] [LOG] request $e @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     646ms] [LOG] %c[POST] %c[/gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/footprint/log] font-weight: 600;color:#ae2727 font-weight: 600; {url: https://gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/footprint/log, body: Object, reportProgress: false, withCredentials: false, responseType: json} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     655ms] [LOG] %cdss-reports request color: red @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     661ms] [LOG] request $e @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     662ms] [LOG] %c[POST] %c[/gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/transactions/type/get] font-weight: 600;color:#ae2727 font-weight: 600; {url: https://gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/transactions/type/get, body: Object, reportProgress: false, withCredentials: false, responseType: json} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     697ms] [LOG] %c[POST] %c[/gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/locking-administration/add] font-weight: 600;color:#27ae60 font-weight: 600; {headers: F, status: 200, statusText: OK, url: https://gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/locking-administration/add, ok: true} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     698ms] [LOG] %cdss-reports request color: red @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     698ms] [LOG] request $e @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     699ms] [LOG] %c[POST] %c[/gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/subscriber-account/get] font-weight: 600;color:#ae2727 font-weight: 600; {url: https://gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/subscriber-account/get, body: Object, reportProgress: false, withCredentials: false, responseType: json} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     708ms] [LOG] %c[POST] %c[/gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/marquees/get-all] font-weight: 600;color:#27ae60 font-weight: 600; {headers: F, status: 200, statusText: OK, url: https://gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/marquees/get-all, ok: true} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     708ms] [LOG] [Object] @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     795ms] [LOG] %c[POST] %c[/gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/footprint/log] font-weight: 600;color:#27ae60 font-weight: 600; {headers: F, status: 200, statusText: OK, url: https://gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/footprint/log, ok: true} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     796ms] [LOG] {statusCode: 0, statusMessage: success, severity: 0, requestId: 7534f3aa-94fc-4c4f-8f9f-ea1d356bb0dd, payload: null} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[     886ms] [LOG] %c[POST] %c[/gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/transactions/type/get] font-weight: 600;color:#27ae60 font-weight: 600; {headers: F, status: 200, statusText: OK, url: https://gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/transactions/type/get, ok: true} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1091ms] [LOG] %c[POST] %c[/gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/subscriber-account/get] font-weight: 600;color:#27ae60 font-weight: 600; {headers: F, status: 200, statusText: OK, url: https://gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/subscriber-account/get, ok: true} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1091ms] [LOG] reshh {statusCode: 0, statusMessage: success, severity: 0, requestId: b2007444-e188-4105-b578-27e3b03939ca, payload: Object} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1092ms] [LOG] save tracking call reason null @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1093ms] [LOG] activation from shehab {statusCode: 0, statusMessage: success, severity: 0, requestId: b2007444-e188-4105-b578-27e3b03939ca, payload: Object} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1097ms] [LOG] sessionStorage.getItem ^[0-9]{6,15} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1101ms] [LOG] gift number:  0 @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1105ms] [LOG] this.isopenedNav :  undefined @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1109ms] [LOG] this.isopened :  true @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1110ms] [LOG] this.isopenedNav :  true @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1110ms] [LOG] this.isopened :  true @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1111ms] [LOG] account-admin @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1111ms] [LOG] %cdss-reports request color: red @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1112ms] [LOG] request $e @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1115ms] [LOG] %c[POST] %c[/gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/nba/get-all] font-weight: 600;color:#ae2727 font-weight: 600; {url: https://gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/nba/get-all, body: Object, reportProgress: false, withCredentials: false, responseType: json} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1120ms] [LOG] hereeeeeeeeeee:  account-admin @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1134ms] [ERROR] ERROR le: NG02100
+    at Rn (https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/vendor.js:647:26)
+    at P.transform (https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/vendor.js:691:261)
+    at Y8 (https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/vendor.js:1847:245)
+    at Object.e0 (https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/vendor.js:1847:1035)
+    at bg (https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/src_app_layout_pages_customer-care_customer-care_module_ts.js:1:29389)
+    at M5 (https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/vendor.js:1478:623)
+    at Fo (https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/vendor.js:1470:2394)
+    at t9 (https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/vendor.js:1470:2825)
+    at Fo (https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/vendor.js:1470:2850)
+    at z5 (https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/vendor.js:1478:6345) @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/vendor.js:1351
+[    1136ms] [ERROR] ERROR le: NG02100
+    at Rn (https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/vendor.js:647:26)
+    at P.transform (https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/vendor.js:691:261)
+    at Y8 (https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/vendor.js:1847:245)
+    at Object.e0 (https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/vendor.js:1847:1035)
+    at bg (https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/src_app_layout_pages_customer-care_customer-care_module_ts.js:1:29618)
+    at M5 (https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/vendor.js:1478:623)
+    at Fo (https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/vendor.js:1470:2394)
+    at t9 (https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/vendor.js:1470:2825)
+    at Fo (https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/vendor.js:1470:2850)
+    at z5 (https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/vendor.js:1478:6345) @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/vendor.js:1351
+[    1470ms] [LOG] DATEEEEEEEEEEEEEEEEEEEEEEE 2145902359334 @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/default-src_app_core_service_administrator_service-offering-plans_service_ts-src_app_core_ser-63ec00.js:1
+[    1470ms] [LOG] DATEEEEEEEEEEEEEEEEEEEEEEE 2145902359334 @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/default-src_app_core_service_administrator_service-offering-plans_service_ts-src_app_core_ser-63ec00.js:1
+[    1476ms] [LOG] DATEEEEEEEEEEEEEEEEEEEEEEE 2145902359334 @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/default-src_app_core_service_administrator_service-offering-plans_service_ts-src_app_core_ser-63ec00.js:1
+[    1477ms] [LOG] DATEEEEEEEEEEEEEEEEEEEEEEE 2145902359334 @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/default-src_app_core_service_administrator_service-offering-plans_service_ts-src_app_core_ser-63ec00.js:1
+[    1761ms] [LOG] %c[POST] %c[/gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/nba/get-all] font-weight: 600;color:#27ae60 font-weight: 600; {headers: F, status: 200, statusText: OK, url: https://gateway-service-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/nba/get-all, ok: true} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1762ms] [LOG] result of gifts:  {statusCode: 0, statusMessage: success, severity: 0, requestId: 31894d0f-675a-4aa1-97f1-cbae20f25884, payload: Array(0)} @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1764ms] [LOG] gift number:  0 @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1764ms] [LOG] gift number:  0 @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1764ms] [LOG] actiom  false @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1765ms] [LOG] %cresponse payload :  color:orange [] @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[    1765ms] [LOG] this.giftsShow [] @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[   52887ms] [LOG] this.isopenedNav :  false @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[   52888ms] [LOG] this.isopened :  true @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[   52888ms] [LOG] this.isopenedNav :  false @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[   52888ms] [LOG] this.isopened :  true @ https://ccat-helm-ccat.apps.ocp-test.internal.eg.vodafone.com/ccat/main.js:1
+[  175080ms] [LOG] Add button not found @ :1

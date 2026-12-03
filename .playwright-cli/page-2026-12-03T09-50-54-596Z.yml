@@ -1,0 +1,9 @@
+- generic [ref=e10]:
+  - generic [ref=e13]:
+    - generic [ref=e14]:
+      - generic [ref=e15]: Username
+      - textbox [disabled] [ref=e16]: AbdallahO1
+    - generic [ref=e17]:
+      - generic [ref=e18]: Password
+      - textbox [active] [ref=e19]
+  - button "Sign in" [disabled] [ref=e21]

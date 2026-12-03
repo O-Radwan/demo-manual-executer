@@ -1,0 +1,2 @@
+[   12133ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://172.21.36.115/occontrolpanel/?w=user/login:1
+[   12181ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://172.21.36.115/favicon.ico:1

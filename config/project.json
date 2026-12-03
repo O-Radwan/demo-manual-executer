@@ -1,0 +1,16 @@
+{
+  "name": "ccatOmnia",
+  "defaultEnvironment": "dev",
+  "kb": {
+    "baseUrl": "",
+    "project": ""
+  },
+  "login": { "mode": "session" },
+  "playwright": {
+    "browser": "chromium",
+    "mode": "headed",
+    "persistent": false,
+    "dashboard": true,
+    "workers": 1
+  }
+}

@@ -1,0 +1,8 @@
+
+# AgenTeX
+.env
+.env.*
+!.env.example
+executions/*
+!executions/README.md
+test/.auth/
