@@ -11,6 +11,8 @@
     "mode": "headed",
     "persistent": false,
     "dashboard": true,
-    "workers": 1
+    "workers": 1,
+    "ignoreHTTPSErrors": true,
+    "launchArgs": ["--ignore-certificate-errors"]
   }
 }

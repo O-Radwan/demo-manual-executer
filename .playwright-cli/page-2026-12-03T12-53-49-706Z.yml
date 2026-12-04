@@ -1,0 +1,25 @@
+- generic [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - generic [ref=f1e4]: 03.12.2026 14:48
+      - generic [ref=f1e7]:
+        - link [ref=f1e9] [cursor=pointer]:
+          - /url: /occontrolpanel
+        - heading [level=2] [ref=f1e11]:
+          - paragraph [ref=f1e12]: Opencode Control Panel
+    - navigation
+  - group "Login" [ref=f1e21]:
+    - generic [ref=f1e24]:
+      - generic [ref=f1e25]: "Username:"
+      - textbox "Username" [active] [ref=f1e26]
+    - generic [ref=f1e27]:
+      - generic [ref=f1e28]:
+        - generic [ref=f1e29]: "Password:"
+        - textbox "Password" [ref=f1e30]
+      - generic [ref=f1e32]:
+        - checkbox "Remember me" [ref=f1e33]
+        - text: Remember me
+    - button "Sign-in" [ref=f1e36] [cursor=pointer]
+  - contentinfo [ref=f1e37]:
+    - separator [ref=f1e38]
+    - generic [ref=f1e39]: © Patented technology. Copyright 2005-2026 Opencode Systems Ltd. All rights reserved.

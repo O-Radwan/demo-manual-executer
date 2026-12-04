@@ -1,0 +1,58 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - generic [ref=f2e3]:
+      - generic [ref=f2e4]:
+        - generic [ref=f2e5]: "Logged as (Test) at server: CA5-USSDC4_TESTBED-01"
+        - generic [ref=f2e7]: 03.12.2026 14:49
+      - generic [ref=f2e8]:
+        - link [ref=f2e10] [cursor=pointer]:
+          - /url: /occontrolpanel
+        - heading [level=2] [ref=f2e12]:
+          - paragraph [ref=f2e13]: Opencode Control Panel
+    - navigation [ref=f2e15]:
+      - navigation [ref=f2e17]:
+        - generic [ref=f2e18]:
+          - menu [ref=f2e19]:
+            - menuitem [ref=f2e20]:
+              - link " Home" [ref=f2e21] [cursor=pointer]:
+                - /url: /occontrolpanel/index.php
+                - generic [ref=f2e22]: 
+                - text: Home
+          - menu [ref=f2e23]:
+            - menuitem [ref=f2e24]:
+              - link " Profile" [ref=f2e25] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=f2e26]: 
+                - text: Profile
+              - text:   ✏ 
+            - menuitem [ref=f2e28]:
+              - link " Help" [ref=f2e29] [cursor=pointer]:
+                - /url: /ocdocs
+                - generic [ref=f2e30]: 
+                - text: Help
+            - menuitem [ref=f2e31]:
+              - link " Logout" [ref=f2e32] [cursor=pointer]:
+                - /url: /occontrolpanel/index.php?w=user/logout
+                - generic [ref=f2e33]: 
+                - text: Logout
+      - generic [ref=f2e34]: Dashboard
+  - generic [ref=f2e39]:
+    - generic [ref=f2e42]:
+      - generic [ref=f2e43]: Services
+      - generic [ref=f2e48]:
+        - link [ref=f2e50] [cursor=pointer]:
+          - /url: /occontrolpanel/index.php?w=ocbrowser/services
+        - link "Network Browser" [ref=f2e52] [cursor=pointer]:
+          - /url: /occontrolpanel/index.php?w=ocbrowser/services
+    - generic [ref=f2e55]:
+      - generic [ref=f2e56]: Logs
+      - generic [ref=f2e61]:
+        - link [ref=f2e63] [cursor=pointer]:
+          - /url: /occontrolpanel/index.php?w=ocbrowser/logs
+        - link "Network Browser Logs" [ref=f2e65] [cursor=pointer]:
+          - /url: /occontrolpanel/index.php?w=ocbrowser/logs
+  - contentinfo [ref=f2e66]:
+    - separator [ref=f2e67]
+    - generic [ref=f2e69]:
+      - generic [ref=f2e70]: © Patented technology. Copyright 2005-2026 Opencode Systems Ltd. All rights reserved.
+      - generic [ref=f2e71]: ocpanel 2.1.1

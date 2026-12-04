@@ -1,0 +1,36 @@
+- generic [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - generic [ref=f4e3]:
+      - generic [ref=f4e4]: 03.12.2026 14:59
+      - generic [ref=f4e7]:
+        - link [ref=f4e9] [cursor=pointer]:
+          - /url: /occontrolpanel
+        - heading [level=2] [ref=f4e11]:
+          - paragraph [ref=f4e12]: Opencode Control Panel
+    - navigation
+  - group "Login" [ref=f4e21]:
+    - generic [ref=f4e24]:
+      - generic [ref=f4e25]: "Username:"
+      - textbox "Username" [active] [ref=f4e26]: testtest
+    - generic [ref=f4e27]:
+      - generic [ref=f4e28]:
+        - generic [ref=f4e29]: "Password:"
+        - textbox "Password" [ref=f4e30]: Test123456
+      - generic [ref=f4e32]:
+        - checkbox "Remember me" [ref=f4e33]
+        - text: Remember me
+      - generic [ref=f4e35]:
+        - generic [ref=f4e36]: "Verify code:"
+        - img "verify code" [ref=f4e37] [cursor=pointer]
+        - link "Get a new code" [ref=f4e38] [cursor=pointer]:
+          - /url: /occontrolpanel/index.php?w=user/login/captcha&refresh=1
+        - textbox "Verify code:" [ref=f4e39]
+    - button "Sign-in" [ref=f4e42] [cursor=pointer]
+    - generic [ref=f4e44]:
+      - paragraph [ref=f4e45]: "Please fix the following input errors:"
+      - list [ref=f4e46]:
+        - listitem [ref=f4e47]: "ldap: Error Connection to LDAP"
+        - listitem [ref=f4e48]: "local: Username or Password is incorrect."
+  - contentinfo [ref=f4e49]:
+    - separator [ref=f4e50]
+    - generic [ref=f4e51]: © Patented technology. Copyright 2005-2026 Opencode Systems Ltd. All rights reserved.

@@ -1,0 +1,30 @@
+- generic [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - generic [ref=f2e3]:
+      - generic [ref=f2e4]: 03.12.2026 14:58
+      - generic [ref=f2e7]:
+        - link [ref=f2e9] [cursor=pointer]:
+          - /url: /occontrolpanel
+        - heading [level=2] [ref=f2e11]:
+          - paragraph [ref=f2e12]: Opencode Control Panel
+    - navigation
+  - group "Login" [ref=f2e21]:
+    - generic [ref=f2e24]:
+      - generic [ref=f2e25]: "Username:"
+      - textbox "Username" [active] [ref=f2e26]
+    - generic [ref=f2e27]:
+      - generic [ref=f2e28]:
+        - generic [ref=f2e29]: "Password:"
+        - textbox "Password" [ref=f2e30]
+      - generic [ref=f2e32]:
+        - checkbox "Remember me" [ref=f2e33]
+        - text: Remember me
+    - button "Sign-in" [ref=f2e36] [cursor=pointer]
+    - generic [ref=f2e38]:
+      - paragraph [ref=f2e39]: "Please fix the following input errors:"
+      - list [ref=f2e40]:
+        - listitem [ref=f2e41]: Username cannot be blank.
+        - listitem [ref=f2e42]: Password cannot be blank.
+  - contentinfo [ref=f2e43]:
+    - separator [ref=f2e44]
+    - generic [ref=f2e45]: © Patented technology. Copyright 2005-2026 Opencode Systems Ltd. All rights reserved.

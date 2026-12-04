@@ -25,65 +25,57 @@
     - fill: password field ** USSD_PASSWORD from env **
     - click: Sign in button
 
-3. Navigate to Network Browser section
-    - Look for "Network Browser" under Services
-    - Click: Network Browser
 
-4. Search for short code 4058
-    - Locate: Service Filter input field with ID `#s-filter-all`
-    - Click: Service Filter input field to focus
-    - Clear: Any existing text in the field
-    - Type slowly: ** USSD_SHORTCODE from env ** (enter `4058`)
-    - Wait: 1500ms for the results grid to filter and update
-    - Verify: Service containing code 4058 is displayed in the search results (should show matching rows in the table)
+3. Navigate to USSD SC Open Code Tool
 
-5. View service details
-    - Locate: First row in the services table (should contain code 4058 after filtering)
-    - Find: "View" link/button in the Command column of that row
-    - Click: View button/link (this may open a details viewer or reveal additional options on the same page)
-    - Wait: 1000ms for any UI updates
-    - Verify: Service details are displayed (may appear as inline details, modal, or expanded row)
+    - Goto: https://172.21.36.115/occontrolpanel/index.php?w=ocbrowser&m=services/vxml&a=menu_test&menu_id=10251
+ 
+4. Enter subscriber MSISDN and send request
+    - Locate the MSISDN input field (located in iframe)
+    - Find visible text input element with type="text"
+    - Type: **201030215313 **
+    - Wait: 2 seconds
+    - Click: Send button (green button)
+    - Wait: 2 seconds for the USSD request to be processed
+    - Verify: Response displayed with menu options (1, 2, 4)
+    - Verify: Short code 4058 is shown in the session logs/results
 
-6. Test short code 4058
-    - After viewing service details, look for a Test button or Test link on the page
-    - Alternative: Return to the Network Browser and locate the Test button/link in the Command column of the row containing short code 4058
-    - If Test button is available:
-        - Click: Test button/link
-        - Wait: for the test execution page to load
-        - Verify: Short code 4058 test page is displayed successfully
-    - If Test button is not available:
-        - Note: This step may be optional depending on the service configuration
-
-7. Enter subscriber MSISDN and send request
-    - On the service details page or after clicking View, locate the MSISDN input field
-    - Possible selectors: `input[name*="msisdn"]`, `input[placeholder*="MSISDN"]`, `input[name*="phone"]`
-    - Fallback: If the MSISDN field is not found, use the first visible text input field on the page
-    - Type: ** CCAT_MSISIDN from env ** (enter `1030215313`)
-    - Look for: Send button on the same page/form
-    - Click: Send button to submit the USSD request
-    - Wait: 2000ms for the USSD request to be processed and response to appear
-    - Verify: A response for short code 4058 is displayed (may show menu options or confirmation message)
-
-8. Select menu option 4
-    - Locate the input field below the displayed menu options
-    - Type: 4
-    - Click: Send
-    - Wait for the next menu or response to be displayed
-    - Verify: The request is processed successfully and the next screen is displayed
-
-9. Select menu option 3
-    - Locate the input field below the displayed menu options
-    - Type: 3
-    - Click: Send
-    - Wait for the next menu or response to be displayed
-    - Verify: The request is processed successfully and the next screen is displayed
-
-10. Confirm subscription
-    - Locate the input field below the displayed menu options
+5. Select menu option 1 (Plus69)
+    - Locate the visible input field in the USSD dialog (in iframe)
     - Type: 1
-    - Click: Send
-    - Wait for the confirmation request to be processed
-    - Verify: Subscription confirmation is completed successfully and a success message or final response is displayed
+    - Wait: 2 seconds
+    - Click: Send button (green button)
+    - Wait: 2 seconds after Send button press for server processing
+    - Verify: Next menu/screen is displayed successfully
+
+6. Select menu option 4 (Extreme packages)
+    - Locate the visible input field in the USSD dialog (in iframe)
+    - Clear previous value
+    - Type: 4
+    - Wait: 2 seconds
+    - Click: Send button (green button)
+    - Wait: 2 seconds after Send button press for server processing
+    - Verify: Next menu/screen is displayed successfully
+
+7. Select menu option 3 (specific package)
+    - Locate the visible input field in the USSD dialog (in iframe)
+    - Clear previous value
+    - Type: 3
+    - Wait: 2 seconds
+    - Click: Send button (green button)
+    - Wait: 2 seconds after Send button press for server processing
+    - Verify: Next menu/screen is displayed successfully
+
+8. Confirm subscription with option 1
+    - Locate the visible input field in the USSD dialog (in iframe)
+    - Clear previous value
+    - Type: 1
+    - Wait: 2 seconds
+    - Click: Send button (green button)
+    - Wait: 2 seconds after Send button press for confirmation processing
+    - Wait: 2 seconds after Send button press for server processing
+    - Verify: Subscription confirmation completed
+    - Verify: Success message displayed: "بنجاح تم الاشتراك في اكستریم نت 30ج 1100MB"
 
 
 **Expected Results:**
@@ -92,5 +84,6 @@
     * The subscription request is completed successfully.
     * The following message is displayed:
 
-    "بنجاح تم الاشتراك في اكستريم نت 30ج 1100MB"
+    "بنجاح تم الاشتراك في اكستریم نت 30ج 1100MB"
+
 

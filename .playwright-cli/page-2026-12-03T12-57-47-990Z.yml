@@ -1,0 +1,195 @@
+- generic [active] [ref=f7e1]:
+  - table [ref=f7e3]:
+    - rowgroup [ref=f7e4]:
+      - row [ref=f7e5]:
+        - 'cell "Logged as TEST at server: CA5-USSDC4_TESTBED-01 03.12.2026 14:52" [ref=f7e6]':
+          - generic [ref=f7e7]: "Logged as TEST at server: CA5-USSDC4_TESTBED-01"
+          - generic [ref=f7e8]: 03.12.2026 14:52
+      - row [ref=f7e9]:
+        - cell [ref=f7e10]
+        - cell "Network Browser Studio" [ref=f7e12]
+        - cell [ref=f7e13]
+      - row [ref=f7e15]:
+        - cell [ref=f7e16]
+  - navigation [ref=f7e18]:
+    - generic [ref=f7e19]:
+      - menu [ref=f7e20]:
+        - menuitem [ref=f7e21]:
+          - link " Home" [ref=f7e22] [cursor=pointer]:
+            - /url: /occontrolpanel/index.php
+            - generic [ref=f7e23]: 
+            - text: Home
+      - menu [ref=f7e24]:
+        - menuitem [ref=f7e25]:
+          - link " Profile" [ref=f7e26] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=f7e27]: 
+            - text: Profile
+          - text:   ✏ 
+        - menuitem [ref=f7e29]:
+          - link " Help" [ref=f7e30] [cursor=pointer]:
+            - /url: /ocdocs
+            - generic [ref=f7e31]: 
+            - text: Help
+        - menuitem [ref=f7e32]:
+          - link " Logout" [ref=f7e33] [cursor=pointer]:
+            - /url: /occontrolpanel/index.php?w=user/logout
+            - generic [ref=f7e34]: 
+            - text: Logout
+      - menu [ref=f7e35]:
+        - menuitem [ref=f7e36]:
+          - link "Services" [ref=f7e37] [cursor=pointer]:
+            - /url: /occontrolpanel/index.php?w=ocbrowser/services
+        - menuitem [ref=f7e39]:
+          - link "Tests" [ref=f7e40] [cursor=pointer]:
+            - /url: /occontrolpanel/index.php?w=ocbrowser/tests
+        - menuitem [ref=f7e42]:
+          - link "Log Files" [ref=f7e43] [cursor=pointer]:
+            - /url: /occontrolpanel/index.php?w=ocbrowser/logs
+  - table [ref=f7e45]:
+    - rowgroup [ref=f7e46]:
+      - row [ref=f7e47]:
+        - cell [ref=f7e48]
+      - row [ref=f7e49]:
+        - cell [ref=f7e50]
+        - cell [ref=f7e52]:
+          - table [ref=f7e53]:
+            - rowgroup [ref=f7e54]:
+              - row [ref=f7e55]:
+                - cell [ref=f7e56]
+              - row [ref=f7e57]:
+                - cell [ref=f7e58]
+                - 'cell "2000_MI / branch: master / 2000newcons.vxml (1893asansas) Files Tests Version Control Settings Test Actions Validate Service Tree More…" [ref=f7e59]':
+                  - list [ref=f7e60]:
+                    - listitem [ref=f7e61]:
+                      - link "2000_MI" [ref=f7e62] [cursor=pointer]:
+                        - /url: index.php?w=ocbrowser&m=services&a=service_files&cServiceId=1353
+                    - listitem [ref=f7e63]:
+                      - text: /
+                      - 'link "branch: master" [ref=f7e64] [cursor=pointer]':
+                        - /url: index.php?w=ocbrowser&m=services&a=service_version_control&cServiceId=1353
+                    - listitem [ref=f7e65]:
+                      - text: /
+                      - generic [ref=f7e66]: 2000newcons.vxml (1893asansas)
+                  - generic [ref=f7e68]:
+                    - link "Files" [ref=f7e69] [cursor=pointer]:
+                      - /url: index.php?w=ocbrowser&m=services&a=service_files&cServiceId=1353
+                    - link "Tests" [ref=f7e70] [cursor=pointer]:
+                      - /url: index.php?w=ocbrowser&m=tests&cServiceId=1353
+                    - link "Version Control" [ref=f7e71] [cursor=pointer]:
+                      - /url: index.php?w=ocbrowser&m=services&a=service_version_control&cServiceId=1353
+                    - link "Settings" [ref=f7e72] [cursor=pointer]:
+                      - /url: index.php?w=ocbrowser&m=services&a=service_settings&cServiceId=1353
+                  - generic [ref=f7e74]:
+                    - link [ref=f7e75] [cursor=pointer]:
+                      - /url: ./index.php?w=ocbrowser&m=services/vxml&a=menu_test&menu_id=10230
+                      - strong [ref=f7e76]: Test
+                    - link "Actions" [ref=f7e77] [cursor=pointer]:
+                      - /url: "#"
+                    - link "Validate" [ref=f7e78] [cursor=pointer]:
+                      - /url: ./index.php?w=ocbrowser&m=services/vxml&a=menu_validate&menu_id=10230
+                    - link "Service Tree" [ref=f7e79] [cursor=pointer]:
+                      - /url: ./index.php?w=ocbrowser&m=services/vxml&a=view_tree&menu_id=10230
+                    - link "More…" [ref=f7e80] [cursor=pointer]:
+                      - /url: "#"
+                  - iframe [ref=f7e83]:
+                    - generic [ref=f8e2]:
+                      - generic [ref=f8e3]:
+                        - list [ref=f8e4]:
+                          - listitem [ref=f8e5]:
+                            - generic [ref=f8e6] [cursor=pointer]: "Server:"
+                            - combobox "Server:" [ref=f8e7]:
+                              - option "CA5-USSDC4_TESTBED-01" [selected]
+                          - listitem [ref=f8e8]:
+                            - generic "Initiator MSISDN" [ref=f8e9]: "MSISDN:"
+                            - textbox "MSISDN:" [ref=f8e10]
+                            - generic "Open MSISDN Manager" [ref=f8e11] [cursor=pointer]
+                        - generic [ref=f8e12]:
+                          - generic [ref=f8e13]:
+                            - generic "Toggle Optional Settings" [ref=f8e14] [cursor=pointer]
+                            - generic [ref=f8e15]:
+                              - checkbox "Display Links" [checked] [ref=f8e16]
+                              - generic "Check to enable links in menu choices and navigation" [ref=f8e17]: Display Links
+                            - textbox [ref=f8e19]: "*1893asansas#"
+                            - generic [ref=f8e20]:
+                              - generic [ref=f8e21] [cursor=pointer]: Send
+                              - generic [ref=f8e22] [cursor=pointer]: Close dialog
+                          - list [ref=f8e23]:
+                            - listitem [ref=f8e24]: Optional Settings
+                            - listitem [ref=f8e25]:
+                              - generic "Initiator IMSI" [ref=f8e26]: "IMSI:"
+                              - textbox "IMSI:" [ref=f8e27]
+                            - listitem [ref=f8e28]:
+                              - generic "Initiator VLR" [ref=f8e29]: "VLR:"
+                              - textbox "VLR:" [ref=f8e30]
+                            - listitem [ref=f8e31]:
+                              - generic "Initiator HLR" [ref=f8e32]: "HLR:"
+                              - textbox "HLR:" [ref=f8e33]
+                            - listitem [ref=f8e34]:
+                              - generic "USSD Params Variable" [ref=f8e35]: "MAP USSD Params:"
+                              - textbox "MAP USSD Params:" [ref=f8e36]
+                            - listitem [ref=f8e37]:
+                              - generic [ref=f8e38] [cursor=pointer]: "MAP Version:"
+                              - combobox "MAP Version:" [ref=f8e39]:
+                                - option "Unknown" [selected]
+                                - option "1"
+                                - option "2"
+                            - listitem [ref=f8e40]:
+                              - generic "Accessible in services by session$.initiator.type" [ref=f8e41]: "Initiator Type*:"
+                              - textbox "Initiator Type*:" [ref=f8e42]: Websim
+                            - listitem [ref=f8e43]:
+                              - generic "Accessible in services by session$.initiator.name" [ref=f8e44]: "Initiator Name*:"
+                              - textbox "Initiator Name*:" [ref=f8e45]: Websim
+                      - generic [ref=f8e46]:
+                        - generic [ref=f8e47]:
+                          - generic "Toggle Panels" [ref=f8e48]: "Panels:"
+                          - generic [ref=f8e49]:
+                            - strong [ref=f8e50] [cursor=pointer]: Session Logs
+                            - strong [ref=f8e51] [cursor=pointer]: History
+                            - strong [ref=f8e52] [cursor=pointer]: Split View
+                          - button "Full Screen" [ref=f8e53] [cursor=pointer]
+                        - generic [ref=f8e54]:
+                          - button "↔" [ref=f8e55] [cursor=pointer]
+                          - generic [ref=f8e56]:
+                            - generic [ref=f8e57]:
+                              - generic [ref=f8e58]:
+                                - generic "Break on actions" [ref=f8e59]: "Interrupt:"
+                                - generic [ref=f8e60]:
+                                  - strong [ref=f8e61] [cursor=pointer]: "On"
+                                  - strong [ref=f8e62] [cursor=pointer]: "Off"
+                              - button "Clear" [ref=f8e63] [cursor=pointer]
+                            - table [ref=f8e65]:
+                              - rowgroup [ref=f8e66]:
+                                - row [ref=f8e67]:
+                                  - columnheader "Time" [ref=f8e68]
+                                  - columnheader "From" [ref=f8e69]
+                                  - columnheader "Message" [ref=f8e70]
+                              - rowgroup [ref=f8e71]
+                          - generic [ref=f8e73]:
+                            - generic [ref=f8e74]:
+                              - generic "Enable session logs" [ref=f8e75]: "Logs:"
+                              - generic [ref=f8e76]:
+                                - strong [ref=f8e77] [cursor=pointer]: "On"
+                                - strong [ref=f8e78] [cursor=pointer]: "Off"
+                            - generic "Set log level" [ref=f8e79]: "Log level:"
+                            - combobox "Log level:" [ref=f8e80]:
+                              - option "ERR"
+                              - option "WARN"
+                              - option "MSG"
+                              - option "DBG"
+                              - option "DBG2" [selected]
+                              - option "DBG3"
+                            - button "Clear" [ref=f8e81] [cursor=pointer]
+                - cell [ref=f7e84]
+        - cell [ref=f7e85]
+      - row [ref=f7e87]:
+        - cell [ref=f7e88]
+      - row [ref=f7e89]:
+        - cell [ref=f7e90]:
+          - table [ref=f7e91]:
+            - rowgroup [ref=f7e92]:
+              - row [ref=f7e93]:
+                - cell "© Patented technology. Copyright 2005-2026 Opencode Systems Ltd. All rights reserved." [ref=f7e94]
+                - 'cell "version: 1.2.0" [ref=f7e95]'
+      - row [ref=f7e96]:
+        - cell [ref=f7e97]

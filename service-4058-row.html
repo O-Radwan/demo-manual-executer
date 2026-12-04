@@ -1,0 +1,1057 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"><html slick-uniqueid="3"><head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+	<title>Network Browser Studio - Services</title>
+	<link type="text/css" rel="STYLESHEET" href="https://172.21.36.115/occontrolpanel/styles.css">
+  <script language="javascript">
+var VALIDATION_PLEASE_ENTER = 'Please enter this parameter: ';
+  </script>
+<link rel="stylesheet" type="text/css" href="https://172.21.36.115/occontrolpanel/js/topmenu/style.css">
+<script type="text/javascript" src="https://172.21.36.115/occontrolpanel/js/topmenu/script.js"></script>
+
+<style type="text/css">
+	#topnav a {
+		font: bold 11px/16px Verdana, Arial, Helvetica, sans-serif !important;
+	}
+</style>
+	<script type="text/javascript">
+		var prompt_time = 900;
+	</script>
+	<script type="text/javascript" src="https://172.21.36.115/occontrolpanel/js/ajax-check-session.js?1796305912"></script>
+</head>
+<body bgcolor="#ffffff" topmargin="0" leftmargin="0">
+<div style="height:2px;"></div>
+ <table cellpadding="0" cellspacing="0" border="0" align="center" width="99%">
+ <tbody><tr valign="middle" height="20">
+	<td colspan="4" class="txt_small"><span><nobr>Logged as TEST at server: CA5-USSDC4_TESTBED-01</nobr></span>
+	<span style="float:right">03.12.2026 15:51</span></td>
+ </tr>
+ <tr valign="middle">
+	<td align="left" width="20%" class="txt" valign="middle" id="client_logo">
+<img src="https://172.21.36.115/occontrolpanel/getimage.php?type=logo" border="0">	&nbsp;</td>
+	<td align="center" colspan="2" width="60%" class="txt" valign="middle">
+	<span class="pagemaintitle">Network Browser Studio</span>
+	</td>
+	<td align="right" width="20%" class="txt" valign="middle">
+<img src="https://172.21.36.115/occontrolpanel/images/opencode.gif" border="0">		&nbsp;
+		</td>
+	 </tr>
+	<tr><td height="1" colspan="4"><spacer type="block" height="1"></spacer></td></tr>
+</tbody></table>
+<link rel="stylesheet" type="text/css" href="/occontrolpanel/themes/abound/css/bootstrap.css"><link rel="stylesheet" type="text/css" href="/occontrolpanel/themes/abound/css/opencode.css"><!--[if lt IE 9]><script src="/occontrolpanel/themes/abound/js/html5.js"></script><![endif]--><div id="topnavdiv">
+<nav class="navbar navbar-inverse" role="navigation"><div style="width:100%;padding:0;" class="container"><div class="navbar-header"></div><ul class="navbar-left nav navbar-nav" id="yw0" role="menu"><li role="menuitem"><a tabindex="-1" href="/occontrolpanel/index.php"><span class="glyphicon glyphicon-white glyphicon-home"></span> Home</a></li></ul><ul class="navbar-right nav navbar-nav" id="yw1" role="menu"><li icon_right="1" class=" dropdown " role="menuitem"><a class="dropdown-toggle" data-toggle="dropdown" href="#" tabindex="0"><span class="glyphicon glyphicon-white glyphicon-user"></span> Profile <b class="caret"></b></a><ul class="dropdown-menu" id="yt0" aria-labelledby="yt0" role="menu"><li role="menuitem"><a tabindex="-1" href="#"><span class="glyphicon glyphicon-briefcase"></span> Logged as Test</a></li><li role="menuitem"><a tabindex="-1" href="#"><span class="glyphicon glyphicon-hdd"></span> Server: CA5-USSDC4_TESTBED-01
+</a></li><li class="divider"></li><li role="menuitem"><a tabindex="-1" href="/occontrolpanel/index.php?w=user/profile/edit"><span class="glyphicon glyphicon-pencil"></span> Edit Profile</a></li><li role="menuitem"><a tabindex="-1" href="/occontrolpanel/index.php?w=user/profile/changepassword"><span class="glyphicon glyphicon-edit"></span> Change Password</a></li></ul></li><li role="menuitem"><a target="_blank" tabindex="-1" href="/ocdocs"><span class="glyphicon glyphicon-question-sign glyphicon-off"></span> Help</a></li><li role="menuitem"><a tabindex="-1" href="/occontrolpanel/index.php?w=user/logout"><span class="glyphicon glyphicon-white glyphicon-off"></span> Logout</a></li></ul><ul class="navbar-left nav navbar-nav" id="yw2" role="menu"><li id="ocbrowser.services" enabled="1" partsel="1" class=" dropdown " role="menuitem"><a class="dropdown-toggle" data-toggle="dropdown" href="/occontrolpanel/index.php?w=ocbrowser/services" tabindex="0">Services <b class="caret"></b></a><ul class="dropdown-menu" id="yt1" aria-labelledby="yt1" role="menu"><li id="ocbrowser.services.index" enabled="1" partsel="0" role="menuitem"><a tabindex="-1" href="/occontrolpanel/index.php?w=ocbrowser/services/index">Services</a></li><li id="ocbrowser.services.services_repository" enabled="1" partsel="0" role="menuitem"><a tabindex="-1" href="/occontrolpanel/index.php?w=ocbrowser/services/services_repository">Repository</a></li></ul></li><li id="ocbrowser.tests" enabled="1" partsel="1" class=" dropdown " role="menuitem"><a class="dropdown-toggle" data-toggle="dropdown" href="/occontrolpanel/index.php?w=ocbrowser/tests" tabindex="0">Tests <b class="caret"></b></a><ul class="dropdown-menu" id="yt2" aria-labelledby="yt2" role="menu"><li id="ocbrowser.tests.index" enabled="1" partsel="0" role="menuitem"><a tabindex="-1" href="/occontrolpanel/index.php?w=ocbrowser/tests/index">Tests</a></li><li id="ocbrowser.tests.auto_detect" enabled="1" partsel="0" role="menuitem"><a tabindex="-1" href="/occontrolpanel/index.php?w=ocbrowser/tests/auto_detect">Auto-detect</a></li></ul></li><li id="ocbrowser.logs" enabled="1" partsel="1" class=" dropdown " role="menuitem"><a class="dropdown-toggle" data-toggle="dropdown" href="/occontrolpanel/index.php?w=ocbrowser/logs" tabindex="0">Log Files <b class="caret"></b></a><ul class="dropdown-menu" id="yt3" aria-labelledby="yt3" role="menu"><li id="ocbrowser.logs.index" enabled="1" partsel="0" role="menuitem"><a tabindex="-1" href="/occontrolpanel/index.php?w=ocbrowser/logs/index">Log Files</a></li><li id="ocbrowser.logs.index&amp;type=sc" enabled="1" partsel="0" role="menuitem"><a tabindex="-1" href="/occontrolpanel/index.php?w=ocbrowser/logs/index&amp;type=sc">Log Files Per Service Code</a></li></ul></li></ul></div></nav></div>
+<script type="text/javascript" src="/occontrolpanel/themes/abound/js/bootstrap-without-jquery.js"></script><script type="text/javascript" src="/occontrolpanel/themes/abound/js/respond.min.js"></script><table cellpadding="0" cellspacing="0" border="0" align="center" width="99%" bgcolor="#FFFFFF">
+	<tbody><tr>
+	<td height="1" width="100%" bgcolor="#602144" colspan="4"><spacer type="block" width="1" height="1"></spacer></td></tr>
+	<tr>
+		<td height="100%" width="1" bgcolor="#602144"><img src="https://172.21.36.115/occontrolpanel/images//1.gif" width="1" height="1"></td>
+		<td width="100%">
+		 <table cellpadding="0" cellspacing="0" border="0" align="center" width="99%">
+			<tbody><tr>
+			 <td height="5" colspan="4"><spacer type="block" height="2"></spacer></td></tr>
+			<tr>
+				<td class="txt" width="24">&nbsp;</td>
+				<td class="txt" width="100%">
+
+<!-- Pop-Ups -->
+<link rel="stylesheet" type="text/css" href="getscript.php?group=web&amp;web=ocbrowser&amp;type=css&amp;name=pop-ups">
+<link rel="stylesheet" type="text/css" href="getscript.php?group=web&amp;web=ocbrowser&amp;type=css&amp;name=common/popup-content">
+<link rel="stylesheet" type="text/css" href="getscript.php?group=web&amp;web=ocbrowser&amp;type=css&amp;name=common/search">
+
+<!-- Common Styles -->
+<link rel="stylesheet" type="text/css" href="getscript.php?group=web&amp;web=ocbrowser&amp;type=css&amp;name=common/common-service">
+<link type="text/css" rel="stylesheet" href="getscript.php?group=web&amp;web=ocbrowser&amp;type=css&amp;name=common/service-git">
+<link type="text/css" rel="stylesheet" href="getscript.php?group=web&amp;web=ocbrowser&amp;type=css&amp;name=common/service-reload">
+
+<!-- MooTools -->
+<script type="text/javascript" src="js/mootools/mootools-core-1.4.5-full-compat-yc.js"></script>
+<script type="text/javascript" src="js/mootools/mootools-more-1.4.0.1.js"></script>
+<script type="text/javascript" src="getscript.php?group=web&amp;web=ocbrowser&amp;type=javascript&amp;name=common/mootools-oc-1.3.2"></script>
+
+
+<!-- MooTools Date Picker JavaScript and Styles -->
+<link rel="stylesheet" type="text/css" href="getscript.php?group=web&amp;web=ocbrowser&amp;type=css&amp;name=common/datepicker">
+<script type="text/javascript" src="getscript.php?group=web&amp;web=ocbrowser&amp;type=javascript&amp;name=common/datepicker-1.1.7-ugly"></script>
+
+<!-- List Sort, Filter and Paging -->
+<script type="text/javascript" src="getscript.php?group=web&amp;web=ocbrowser&amp;type=javascript&amp;name=common/list-1.1.0-ugly"></script>
+<script type="text/javascript" src="getscript.php?group=web&amp;web=ocbrowser&amp;type=javascript&amp;name=common/search"></script>
+
+<script type="text/javascript" src="getscript.php?group=web&amp;web=ocbrowser&amp;type=javascript&amp;name=common/service-reload"></script>
+<script type="text/javascript" src="getscript.php?group=web&amp;web=ocbrowser&amp;type=javascript&amp;name=common/services-deployment"></script>
+
+<div id="wrapper-message">
+	
+<div id="mid0" class="msgwarning"><a href="javascript:HideMessage('mid0')"><img src="images/close_button.png" alt="Close" class="msg_close_button"></a><div>VXML files with same codes have been found: </div>Code "Cash_Fakka" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1077">Nada</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1063">fakka_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=946">MasterCard</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1270">Menna</a>"<br>Code "055" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1270">Menna</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=998">All_XML_Rouen</a>"<br>Code "44" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1270">Menna</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=994">ElHadaba</a>"<br>Code "MIEnhancement" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=818">COPS_final_A</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1295">Karim_Test</a>"<br>Code "MI_excellence" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1304">GFextreme_Plus_400_launch</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1305">Launching_Plus_400</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1296">karimtrial</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1295">Karim_Test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1353">2000_MI</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1272">MI_PriceUp</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1323">Data_Removing_Plus_7</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1324">Moustafa_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1276">MI_Red_Flash</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1289">Data_Priceup</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1293">Plus_80_MI</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1325">Latest_offers</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1329">Closing_Bundles</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1330">Price_Up2024</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1310">topup_test_mohsen</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1337">Plus_85_Disclosure</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1343">Plus 390 Disclosure</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1349">priceUp_2026</a>"<br>Code "DirectShortCodes" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1304">GFextreme_Plus_400_launch</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1353">2000_MI</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1305">Launching_Plus_400</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1293">Plus_80_MI</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1330">Price_Up2024</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1349">priceUp_2026</a>"<br>Code "00" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1304">GFextreme_Plus_400_launch</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1281">Mohsen_Test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1293">Plus_80_MI</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1323">Data_Removing_Plus_7</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1289">Data_Priceup</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1329">Closing_Bundles</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1330">Price_Up2024</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1349">priceUp_2026</a>"<br>Code "Repurchase_Direct" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1353">2000_MI</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1290">AFCON_promo</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=748">010_tnps_test</a>"<br>Code "Univer_USSDCo" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=865">UniversalCode</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1079">yara_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1295">Karim_Test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1350">NEW_SC</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1352">RX_Closure_rem_SCs</a>"<br>Code "MasterCard_SC" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=946">MasterCard</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1122">Master_Card_testing</a>"<br>Code "4203" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=905">Flex_Family</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1036">ACP_MI</a>"<br>Code "12335" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1133">2000_MI_Dummy</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1135">check</a>"<br>Code "CashUtilities" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=946">MasterCard</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=947">test_info</a>"<br>Code "666" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1136">BT_DEALERS_new</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1079">yara_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1227">testAbdelRahman</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1281">Mohsen_Test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1327">jimy_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1350">NEW_SC</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1351">Fakka_29_Card</a>"<br>Code "Rollb_EU_Corp" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=874">247EnterpriseEN</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1188">nID_test_salma</a>"<br>Code "MI_Portfolio" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=865">UniversalCode</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1353">2000_MI</a>"<br>Code "2010" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1169">2000_MI_Revamp</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1353">2000_MI</a>"<br>Code "MassTariff" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=818">COPS_final_A</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1201">IFIX_TEST</a>"<br>Code "NextBestChannel" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=818">COPS_final_A</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1201">IFIX_TEST</a>"<br>Code "CVM_Cash_Flex_IN_MI_" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=946">MasterCard</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=899">3ard_Vodafone</a>"<br>Code "Red_Installment_Elig" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=818">COPS_final_A</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1201">IFIX_TEST</a>"<br>Code "new_888" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=818">COPS_final_A</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1201">IFIX_TEST</a>"<br>Code "pre_renewal" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=818">COPS_final_A</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1201">IFIX_TEST</a>"<br>Code "PAYASGOMT" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=818">COPS_final_A</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1201">IFIX_TEST</a>"<br>Code "Loyalty_inquiry" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=818">COPS_final_A</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1201">IFIX_TEST</a>"<br>Code "010_Enterprise_Menus" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=865">UniversalCode</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1222">Shahid_flex75</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1180">Portfolio_FNI_FIXMENU</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=997">youssef_test</a>"<br>Code "Postpaid" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=818">COPS_final_A</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1201">IFIX_TEST</a>"<br>Code "Prepaid" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=818">COPS_final_A</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1201">IFIX_TEST</a>"<br>Code "12323" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1105">RamadanReligiousBundle</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1178">testportfolio</a>"<br>Code "868BTRAN" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=619">Raseed_Extra_opcd_change</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1130">CSM</a>"<br>Code "2000" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1304">GFextreme_Plus_400_launch</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=871">4G</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1305">Launching_Plus_400</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1272">MI_PriceUp</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1285">MI_sep</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1281">Mohsen_Test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1289">Data_Priceup</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1293">Plus_80_MI</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1329">Closing_Bundles</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1330">Price_Up2024</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1337">Plus_85_Disclosure</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1343">Plus 390 Disclosure</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1349">priceUp_2026</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1341">5G_LBA_PROMO</a>"<br>Code "COPS_final_ACloud" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=818">COPS_final_A</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1201">IFIX_TEST</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1295">Karim_Test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1350">NEW_SC</a>"<br>Code "ACP_ESP_MASS_DUMMY" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1130">CSM</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=806">3alam_Elshohra</a>"<br>Code "rollbackEUStepup" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=865">UniversalCode</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1167">StopForceMigration_dummy</a>"<br>Code "12310" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1163">SME_SOHO_dummy</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1167">StopForceMigration_dummy</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1166">rollback_folder</a>"<br>Code "rbSPOCStepup" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=874">247EnterpriseEN</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1167">StopForceMigration_dummy</a>"<br>Code "200" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1304">GFextreme_Plus_400_launch</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1130">CSM</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1079">yara_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=748">010_tnps_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1281">Mohsen_Test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1325">Latest_offers</a>"<br>Code "COUNT1_IRS" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=894">recharge_IRS</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1209">Payment_Test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1204">omar_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1246">Payments_Bassma</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1249">Mass_New_Cards</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1237">Bassma_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1227">testAbdelRahman</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1296">karimtrial</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1351">Fakka_29_Card</a>"<br>Code "call_collect" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1225">callcollect_isdp</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1203">37services</a>"<br>Code "12326" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1167">StopForceMigration_dummy</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1166">rollback_folder</a>"<br>Code "202" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1079">yara_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1229">Launching_New_Year_Promo_Roaming</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1336">MennaZtest</a>"<br>Code "2280" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1353">2000_MI</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1293">Plus_80_MI</a>"<br>Code "red_enterprise_eng_t" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=995">red_enterprise_eng_t</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1245">salma_test</a>"<br>Code "OverScratch_IRS" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=894">recharge_IRS</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1246">Payments_Bassma</a>"<br>Code "999" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1123">controlat_expiry_1</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1251">Flex_Price_Up</a>"<br>Code "880" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1123">controlat_expiry_1</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1251">Flex_Price_Up</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1296">karimtrial</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1204">omar_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1350">NEW_SC</a>"<br>Code "flex_migartion2" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=714">AllmigrationsRev</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1251">Flex_Price_Up</a>"<br>Code "SuperFlex_addon" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=714">AllmigrationsRev</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1251">Flex_Price_Up</a>"<br>Code "SuperFlex_limit" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=714">AllmigrationsRev</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1251">Flex_Price_Up</a>"<br>Code "505" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1076">PCM_505</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1237">Bassma_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1296">karimtrial</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1077">Nada</a>"<br>Code "pay_ATM_VMT" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=946">MasterCard</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1122">Master_Card_testing</a>"<br>Code "4057__" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=895">recharge</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1237">Bassma_test</a>"<br>Code "Return" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1300">BT_DEALERS</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1237">Bassma_test</a>"<br>Code "9" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1122">Master_Card_testing</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1270">Menna</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1227">testAbdelRahman</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=848">mostafa_crq</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1090">vf_sports</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1336">MennaZtest</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1291">Flex_MI_Promo_Closure</a>"<br>Code "MCK_dailyCloud" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=781">MCK_daily</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1296">karimtrial</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1350">NEW_SC</a>"<br>Code "60" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=848">mostafa_crq</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1237">Bassma_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1277">Flex_Scripts_Changes</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1351">Fakka_29_Card</a>"<br>Code "150" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1184">ACP_DSL</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1295">Karim_Test</a>"<br>Code "stop_MI" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=714">AllmigrationsRev</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1296">karimtrial</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1277">Flex_Scripts_Changes</a>"<br>Code "3ard_Vodafone" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=899">3ard_Vodafone</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1237">Bassma_test</a>"<br>Code "MILC_conflict_offers" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1353">2000_MI</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1325">Latest_offers</a>"<br>Code "909" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1123">controlat_expiry_1</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1277">Flex_Scripts_Changes</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1296">karimtrial</a>"<br>Code "2215" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1169">2000_MI_Revamp</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1353">2000_MI</a>"<br>Code "86" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1249">Mass_New_Cards</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1237">Bassma_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1351">Fakka_29_Card</a>"<br>Code "2023" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1275">Launching_Network_Promo_2023</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1283">Network_Promo_Closure</a>"<br>Code "4209_done" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1303">Ramadan_Promo_2024</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1284">Flex_MI_Promo</a>"<br>Code "Redemption_DirectSCs" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1353">2000_MI</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=748">010_tnps_test</a>"<br>Code "225" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1123">controlat_expiry_1</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1079">yara_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1296">karimtrial</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1350">NEW_SC</a>"<br>Code "12340" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1133">2000_MI_Dummy</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1310">topup_test_mohsen</a>"<br>Code "4117_" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=989">HULK_direct_SC</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1270">Menna</a>"<br>Code "7" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1079">yara_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1281">Mohsen_Test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1296">karimtrial</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1350">NEW_SC</a>"<br>Code "85" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1249">Mass_New_Cards</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1295">Karim_Test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1296">karimtrial</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1327">jimy_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1351">Fakka_29_Card</a>"<br>Code "111" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1235">PushUSSDver2</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1270">Menna</a>"<br>Code "3010_hulk_unified" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1354">HULK</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1296">karimtrial</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=947">test_info</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1077">Nada</a>"<br>Code "FLEX_MP" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=714">AllmigrationsRev</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1296">karimtrial</a>"<br>Code "001" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1294">AFCON_Promo_Launch</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1296">karimtrial</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1281">Mohsen_Test</a>"<br>Code "2024" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1317">CX_Network_Promo</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1270">Menna</a>"<br>Code "recharge" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1300">BT_DEALERS</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1296">karimtrial</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1351">Fakka_29_Card</a>"<br>Code "VoiceWifi" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1331">VFCWD</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1000">F16ForProduction</a>"<br>Code "4005" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=905">Flex_Family</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=714">AllmigrationsRev</a>"<br>Code "watchit" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=905">Flex_Family</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1295">Karim_Test</a>"<br>Code "112" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1295">Karim_Test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1296">karimtrial</a>"<br>Code "116" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1296">karimtrial</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1295">Karim_Test</a>"<br>Code "005" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1294">AFCON_Promo_Launch</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1290">AFCON_promo</a>"<br>Code "201" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1130">CSM</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1341">5G_LBA_PROMO</a>"<br>Code "45" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1079">yara_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1296">karimtrial</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1350">NEW_SC</a>"<br>Code "Mega_kheir_backup" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=946">MasterCard</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1336">MennaZtest</a>"<br>Code "CashDonations" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=946">MasterCard</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1336">MennaZtest</a>"<br>Code "Mega_kheir" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=946">MasterCard</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1336">MennaZtest</a>"<br>Code "4099" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1301">Tasneem_Test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1295">Karim_Test</a>"<br>Code "206" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1079">yara_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1295">Karim_Test</a>"<br>Code "4077" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=902">Community010</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=989">HULK_direct_SC</a>"<br>Code "TrioMared_Purchase" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=895">recharge</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1077">Nada</a>"<br>Code "ramadan25" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=758">ADSL_USB_MI</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1077">Nada</a>"<br>Code "4114" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1339">Zonfoly_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1347">IOT_ESDB</a>"<br>Code "DSL_CVM" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=758">ADSL_USB_MI</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1077">Nada</a>"<br>Code "2828" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1079">yara_test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1336">MennaZtest</a>"<br>Code "3_New" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=792">New_RX</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1295">Karim_Test</a>"<br>Code "3" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1295">Karim_Test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1296">karimtrial</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1350">NEW_SC</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1352">RX_Closure_rem_SCs</a>"<br>Code "3_ACP_Flex" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1273">ACP_Flex_Update</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1296">karimtrial</a>"<br>Code "COUNT1" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=895">recharge</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1204">omar_test</a>"<br>Code "9009" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1295">Karim_Test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1350">NEW_SC</a>"<br>Code "9000" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1295">Karim_Test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1350">NEW_SC</a>"<br>Code "9001" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1295">Karim_Test</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1350">NEW_SC</a>"<br>Code "210" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=792">New_RX</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1352">RX_Closure_rem_SCs</a>"<br>Code "flex_share" found in "<a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1123">controlat_expiry_1</a>, <a class="msglink" href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1352">RX_Closure_rem_SCs</a>"<br></div>
+<div id="mid1" class="msgwarning"><a href="javascript:HideMessage('mid1')"><img src="images/close_button.png" alt="Close" class="msg_close_button"></a>The following file names in <strong>/aux0/customer/ocbrowser/services/</strong> were detected in composite services as well:<br>247EnterpriseEN.vxml, 848_activation.vxml, Anghami_live.vxml, COUNT0.vxml, COUNT1.vxml, Controlat_expiry_date_INQ.vxml, Controlat_expiry_date_INQ_ACP_Flex.vxml, Controlat_expiry_date_INQ_new.vxml, Corona_Gifts.vxml, Corporate_authorized.vxml, FakkaMI.vxml, Fakka_Interact.vxml, Flex_Enterprise_Redemption.vxml, MI_revenue_2054_vodafone_ADSL.vxml, NetworkAnn.vxml, New_International_Promo.vxml, New_RX.vxml, New_RX_ACP_Flex.vxml, New_RX_new.vxml, Non_vodazone_inq.vxml, OverScratch.vxml, RETEN_TRIAL.vxml, Raseed_Extra_opcd_change.vxml, Retention_USSD.vxml, Rmd25.vxml, Roam_Control.vxml, Roaming_menu_info.vxml, Roaming_status_inq.vxml, Rollb_EU_Corp.vxml, SPOC_247.vxml, call_collect.vxml, emerg_serv.vxml, note7_promo.vxml, rbSPOCStepup.vxml, recharge.vxml, reprice.vxml, retentionP1_new.vxml, shahid_promo.vxml, test.vxml</div>	
+<script language="JavaScript">
+<!--
+
+function HideMessage(id)
+{
+	if(document.getElementById)
+	{
+		document.getElementById(id).style.display = 'none';
+	}
+	if(document.all)
+	{
+		document.all[id].style.display = 'none';
+	}
+}
+
+//-->
+</script>
+</div>
+
+<style type="text/css">
+	/* ---------- ---------- General Styles ---------- ---------- */
+	.pageName {
+		text-align: right;
+		margin: 0 0 10px 0;
+	}
+
+	.pageControls {
+		margin-bottom: 5px;
+	}
+
+	.popup-content .large {
+		width: 260px;
+	}
+
+	.alert-message strong {
+		font-weight: bold;
+	}
+
+	#wrapper-services {
+		position: relative;
+		min-height: 450px
+	}
+
+	#list-msg-nofiles td {
+		text-align: center;
+	}
+
+	input[type="checkbox"] {
+		cursor: pointer;
+	}
+
+	tr.c-service td.cs-name {
+		line-height: 0;
+		text-indent: -9999px;
+	}
+
+	tr.c-service td.cs-name:hover {
+		text-decoration: underline;
+	}
+
+	tr.c-service td.cs-name a.cs-page-link {
+		text-align: left;
+		font-weight: bold;
+		cursor: pointer;
+		display: block;
+		text-indent: 0;
+	}
+
+	#controls-selected .spanlink.disabled:hover,
+	#controls-selected .spanlink.inactive:hover {
+		text-decoration: none;
+	}
+
+	/* ---------- ---------- Reload ---------- ---------- */
+	#pu-holder.pu-reload #pu-form-reload {
+		height: 680px;
+	}
+
+	#pu-holder.pu-reload #reload-result {
+		height: 0;
+		padding: 0;
+		width: 100%;
+	}
+
+	#pu-form-reload #list-files .reload-item * {
+		cursor: default;
+	}
+
+	#pu-form-reload #list-files.reload-list {
+		height: 562px;
+		border-bottom: 1px solid #ddd;
+		border-radius: 0 0 4px 4px
+	}
+
+	#reloadControls {
+		display: none;
+	}
+
+	#pu-form-reload #list-nodes.reload-list {
+		height: 540px;
+	}
+
+	.reload-cs-result a {
+		color: inherit;
+		font-weight: bold;
+	}
+
+	/*Animation*/
+	#pu-holder.pu-reload #reload-result,
+	#pu-form-reload .reload-list {
+		-webkit-transition: height 0.3s;
+		-moz-transition: height 0.3s;
+		transition: height 0.3s;
+		-webkit-backface-visibility: hidden;
+	}
+
+	#pu-holder.pu-reload #reload-result.el-expanded {
+		height: 400px;
+	}
+
+	#pu-form-reload #list-files.reload-list.el-reduced {
+		height: 162px;
+	}
+
+	#pu-form-reload #list-nodes.reload-list.el-reduced {
+		height: 140px;
+	}
+
+	.lbl-no-files {
+		color: #D8000C;
+		font-weight: bold;
+	}
+
+	/* ---------- ---------- Sort, Filter, Paging ---------- ---------- */
+	#wrapper-services .sort .s-filter-icon {
+		background: url("images/directory_services/table/sort.png") no-repeat scroll 0 0;
+		position: absolute;
+		left: 3px;
+		top: 2px;
+		width: 12px;
+		height: 12px;
+	}
+
+	#wrapper-services .sort:hover {
+		cursor: pointer;
+	}
+
+	#wrapper-services .sort.asc .s-filter-icon {
+		background: url("images/directory_services/table/sort-asc.png") no-repeat scroll 0 -4px;
+	}
+
+	#wrapper-services .sort.desc .s-filter-icon {
+		background: url("images/directory_services/table/sort-desc.png") no-repeat scroll 0 2px;
+	}
+
+	.s-filter-label {
+		position: relative;
+		text-align: center;
+	}
+
+	.s-list-filter {
+		border: 1px solid #ddd;
+		border-radius: 5px;
+	}
+
+	.s-list-filter:hover {
+		border-color: #667bb7;
+	}
+
+	#s-filter-wrapper {
+		display: inline;
+		margin-left: 20px;
+	}
+
+	#s-filter-all {
+		display: inline;
+		width: 300px;
+		font-size: 12px;
+		font-weight: bold;
+		font-style: italic;
+		height: 28px;
+		line-height: normal;
+		padding: 0 5px;
+		border-radius: 5px 0 0 5px;
+		vertical-align: top;
+	}
+
+	#s-filter-toggle {
+		position: relative;
+		right: 3px;
+		border-radius: 0 5px 5px 0;
+		border-left: none;
+	}
+
+	#s-filter-wrapper #s-filter-toggle.show-more {
+		background: #eeeeee;
+	}
+
+	#s-list-filters th.list-filter-head {
+		border: none;
+		border-bottom: 1px solid #ddd;
+		background: none;
+		filter: none; /* IE6-9 */
+		padding: 5px;
+	}
+
+	#s-list-filters .s-list-filter {
+		width: 100%;
+		text-indent: 2px;
+		height: 21px;
+		padding: 0;
+	}
+
+	#s-list-filters select.s-list-filter {
+		padding: 3px 0 0 0;
+		height: 18px;
+		text-indent: 0;
+	}
+
+	#wrapper-services #filter-reset {
+		font-weight: normal;
+	}
+
+	#s-list-filters .list-filter-head:last-child {
+		vertical-align: middle;
+	}
+
+	/* ---------- ---------- Toggled ---------- ---------- */
+
+	.hidden, .removed { display: none; }
+
+</style>
+
+<div id="wrapper-services">
+	<div class="pageName">Services</div>
+	<div id="sisBtnOpen" class="glyphicon glyphicon-search" title="Open Search in Service"></div>
+<div id="searchInServices"><div id="sisBtnClose" class="glyphicon glyphicon-remove" title="Close Search in Services Panel"></div>
+
+<div id="sisPanelSearch" class="sis-panel-search sis-panel">
+	<input id="sisQuery" class="sis-query" placeholder="Search in services..." type="search" value="" name="search">
+	<div id="sisToggleAdvanced" class="sis-icon-toggle glyphicon glyphicon-cog" title="Advanced Search Options"></div>
+	<div id="sisSubmit" class="sis-submit glyphicon glyphicon-search" title="Search in Services"></div>
+	<div id="sisPreloader" class="sis-preloader spinner">
+		<div class="spinner-container container1">
+			<div class="circle1"></div>
+			<div class="circle2"></div>
+			<div class="circle3"></div>
+			<div class="circle4"></div>
+ 		</div>
+		<div class="spinner-container container2">
+			<div class="circle1"></div>
+			<div class="circle2"></div>
+			<div class="circle3"></div>
+			<div class="circle4"></div>
+		</div>
+		<div class="spinner-container container3">
+			<div class="circle1"></div>
+			<div class="circle2"></div>
+			<div class="circle3"></div>
+			<div class="circle4"></div>
+		</div>
+	</div>
+</div>
+
+<div id="sisPanelError" class="sis-panel-errors sis-panel">
+
+</div>
+
+<ul id="sisPanelParams" class="sis-panel-params sis-panel dropdown-menu">
+	
+	<!-- Searched service files scope-->
+	<li class="dropdown-header" role="presentation">Include service file types in search</li>
+	<li>
+		<label for="sisSearchVXML">VXML</label>
+		<input id="sisSearchVXML" class="sis-scope-file sis-option" type="checkbox" name="VXML" checked="checked">
+		<label for="sisSearchCCXML">CCXML</label>
+		<input id="sisSearchCCXML" class="sis-scope-file sis-option" type="checkbox" name="CCXML" checked="checked">
+		<label for="sisSearchVXML">JavaScript</label>
+		<input id="sisSearchVXML" class="sis-scope-file sis-option" type="checkbox" name="JavaScript" checked="checked">
+	</li>
+
+	<li class="divider" role="presentation"></li>
+
+	<!-- Search advanced options -->
+	<li class="dropdown-header" role="presentation">Advanced Options</li>
+	<li>
+		<label for="sisWholeWords">Whole words</label>
+		<input id="sisWholeWords" class="sis-option" type="checkbox" name="whole">
+		<label for="sisCaseSensitive" class="sis-option">Case sensitive</label>
+		<input id="sisCaseSensitive" class="sis-option" type="checkbox" name="caseSensitive">
+	</li>
+</ul>
+
+<div id="sisPanelResults" class="sis-panel-results sis-panel">
+	<div id="sisResultHeader" class="sis-result-header">
+
+	</div>
+	<div id="sisResultBody" class="sis-result-body">
+
+	</div>
+</div></div>
+<div id="sisOverlay" class="transparent-overlay"></div><div class="pageControls">
+	
+	<div id="s-filter-wrapper">
+		<input tabindex="1" type="text" id="s-filter-all" class="s-list-filter" placeholder="Service Filter" title="Filter service list">
+		<div tabindex="2" id="s-filter-toggle" class="btn" title="Toggle advanced filter options" onclick="sceList.toggleAdvancedFilter();" onkeydown="if (event.keyCode == 13) sceList.toggleAdvancedFilter();">Advanced Filter</div>
+	</div>
+</div><table class="table table-hover table-curved table-striped" style="width: 100%;">
+	<thead>
+		<tr class="table-header">
+			<th class="text-center">
+				<input id="toggleServices" type="checkbox" onchange="toggleServices();">
+			</th>
+			<th class="sort" data-sort="cs-state" style="width:10%;"><div class="s-filter-label">State<div class="s-filter-icon"></div></div></th>
+			<th class="sort asc" data-sort="cs-name" style="width:30%;">
+				<div class="s-filter-label">Name<div class="s-filter-icon"></div></div>
+			</th>
+			<th class="sort" data-sort="cs-code" style="width:15%;">
+				<div class="s-filter-label">Codes<div class="s-filter-icon"></div></div>
+			</th>
+			<th class="sort" data-sort="cs-owner" style="width:10%;">
+				<div class="s-filter-label">Owner<div class="s-filter-icon"></div></div>
+			</th>
+			<th class="sort" data-sort="cs-lastmod" style="width:15%;">
+				<div class="s-filter-label">Last Modified<div class="s-filter-icon"></div></div>
+			</th>
+			<th style="width:20%;">Command</th>
+		</tr>
+		<tr id="s-list-filters" class="table-header hidden">
+			<th></th>
+			<th class="list-filter-head">
+				<select tabindex="3" class="s-list-filter" id="filter-cs-state" title="Filter by service state" onchange="sceList.sceServicesFilter();">
+					<option value="0">All</option>
+					<option value="DEVELOPMENT">Development</option>
+					<option value="TESTING">Testing</option>
+					<option value="PRODUCTION">Production</option>
+				</select>
+			</th>
+			<th class="list-filter-head">
+				<input tabindex="4" class="s-list-filter" id="filter-cs-name" type="text" title="Filter by service name" oninput="sceList.sceServicesFilter();">
+			</th>
+			<th class="list-filter-head">
+				<input tabindex="5" class="s-list-filter" id="filter-cs-code" type="text" title="Filter by service code." oninput="sceList.sceServicesFilter();">
+			</th>
+			<th class="list-filter-head">
+				<select tabindex="6" class="s-list-filter" id="filter-cs-owner" title="Filter by service owner." onchange="sceList.sceServicesFilter();">
+					<option value="0">All</option><option value="Omar">Omar</option><option value="MohamedT1">MohamedT1</option><option value="ahamdy">ahamdy</option><option value="sayman">sayman</option><option value="farouk">farouk</option><option value="mkilany">mkilany</option><option value="esraa">esraa</option><option value="Nmaher">Nmaher</option><option value="Karim">Karim</option><option value="MohsenM">MohsenM</option><option value="samar">samar</option><option value="Ahabashy">Ahabashy</option><option value="admin">admin</option><option value="Rouen">Rouen</option><option value="BFarouk">BFarouk</option><option value="mostafa">mostafa</option><option value="Mohamed">Mohamed</option><option value="Wessam">Wessam</option><option value="Nada">Nada</option><option value="DaheshY">DaheshY</option><option value="ocsupport">ocsupport</option><option value="emansy">emansy</option><option value="GFarag4">GFarag4</option><option value="BasmaH">BasmaH</option><option value="Bassma">Bassma</option><option value="ZaghloulM1">ZaghloulM1</option><option value="abdelrahman">abdelrahman</option><option value="SAbdelaaty">SAbdelaaty</option><option value="aya">aya</option><option value="SalmaY">SalmaY</option><option value="yasmine">yasmine</option><option value="matef">matef</option><option value="ElWattarY">ElWattarY</option><option value="YoussefH">YoussefH</option><option value="Mennas">Mennas</option><option value="amr">amr</option><option value="V18RMostafa4">V18RMostafa4</option><option value="ocdev">ocdev</option><option value="DardeerM">DardeerM</option><option value="MohamedK1">MohamedK1</option><option value="Abdelrahman">Abdelrahman</option><option value="mgazala">mgazala</option><option value="ElBannaO">ElBannaO</option><option value="ocint">ocint</option><option value="Oelbanna">Oelbanna</option><option value="Reem">Reem</option><option value="GomaaM">GomaaM</option><option value="ElZonfolyM">ElZonfolyM</option><option value="ocsce">ocsce</option>
+				</select>
+			</th>
+			<th class="list-filter-head">
+				<input tabindex="7" class="s-list-filter" id="filter-cs-lastmod" type="text" title="Filter by date service was modified" style="display: none;"><input tabindex="7" class="s-list-filter" type="text" title="Filter by date service was modified" style="display: inline-block;">
+			</th>
+			<th class="list-filter-head">
+				<div tabindex="8" id="filter-reset" class="spanlink" onclick="sceList.resetAdvancedFilter();" onkeydown="if (event.keyCode == 13) sceList.resetAdvancedFilter();" title="Clear Filter">Clear Filter</div>
+			</th>
+		</tr>
+	</thead>
+	<tbody class="s-list"><tr id="service-1353" data-id="1353" class="c-service"><td class="cs-select text-center">
+	<input type="checkbox" class="cs-checkbox" data-id="1353" data-name="2000_MI" data-dispname="2000_MI" onchange="checkboxOnChange();">
+</td>
+<td class="cs-state text-center">PRODUCTION</td>
+<td class="cs-name service-name" id="service-name-1353" data-oldname="2000_MI" data-realname="2000_MI">
+	2000_MI
+	<a href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1353" class="cs-page-link" title="Go to composite service page">2000_MI</a>
+</td>
+<td class="cs-code text-center" title="696, 2307, Promo, 2335, 2325, 2315, 4176, 222, 2200, terminal_offer, 2245, 4103_hightiers, 2265, 4174_used, 2150, SimSwap_MILC, 4174, DirectSCs25, DirectShortCodes, MI_3altayer, 4014, Repurchase_Direct, Redemption_DirectSCs, OpenMarket, 1893asansas, ADSL_CVM, 2080, 4105_test, 4173, 4103, 4084, 2280, 2250, 2345, 2365, 2, 2005, 204, SocialBundles, Smart_Pricing_Offer, 4065, 4223, MILC_conflict_offers, 4058, MI_Portfolio, MI_Portfolio_New, 2099, MI_excellence, MI_pilots, HV_new_acq, MILC_Redemption_SCs, MI_ACP, Enterprice_direct, 4105_hightiers, 4104_hightiers, 4131, 4105, 4128, 4067_yara, Conversion_Offer, 4308, 4113, 2010, 2235, 2100, 2225, 2207, 2015_, 4067, 2075, 4177, 2007, 2215, 4067___, Ahly_new, 4147, 2060, 2045, 4103_1, 2040, DirectSCs23">696, 2307, Promo, 2335, 2325, 2315, 4176, 222, 2200, terminal_offer, 2245, 4103_hightiers, 2265, 4174_used, 2150, SimSwap_MILC, 4174, DirectSCs25, DirectShortCodes, MI_3altayer, 4014, Repurchase_Direct, Redemption_DirectSCs, OpenMarket, 1893asansas, ADSL_CVM, 2080, 4105_test, 4173, 4103, 4084, 2280, 2250, 2345, 2365, 2, 2005, 204, SocialBundles, Smart_Pricing_Offer, 4065, 4223, MILC_conflict_offers, 4058, MI_Portfolio, MI_Portfolio_New, 2099, MI_excellence, MI_pilots, HV_new_acq, MILC_Redemption_SCs, MI_ACP, Enterprice_direct, 4105_hightiers, 4104_hightiers, 4131, 4105, 4128, 4067_yara, Conversion_Offer, 4308, 4113, 2010, 2235, 2100, 2225, 2207, 2015_, 4067, 2075, 4177, 2007, 2215, 4067___, Ahly_new, 4147, 2060, 2045, 4103_1, 2040, DirectSCs23</td>
+<td class="cs-owner text-center">MohamedT1</td>
+<td class="cs-lastmod text-center">2026-09-02 12:35:16</td><td class="cs-cmd text-center" width="12%"><a href="index.php?w=ocbrowser&amp;m=services&amp;a=service_files&amp;cServiceId=1353">View</a></td>
+</tr></tbody>
+</table>	<ul class="s-list-pagination"></ul>
+</div> <!-- End #wrapper-services-->
+
+<div id="tr-overlay" class="transparent-overlay"></div>
+<div id="pu-holder" class="popup-holder">
+	<div class="popup-content">
+		<form id="pu-form-create">
+			<div class="box">
+				<div class="s-panel-alt">Services: Create New</div>
+				<div class="form-row">
+					<label class="fieldname" for="service-name" title="Unique service name">Service Name<strong class="required">*</strong>: </label>
+					<input tabindex="1" id="service-name" class="large" type="text" name="service-name">
+					<input type="text" style="display: none;">
+				</div>
+				<div class="form-row info">
+					<strong class="required">*</strong> indicates required field
+				</div>
+				<div class="form-row" id="message-add"></div>
+				<div class="buttons">
+					<div tabindex="2" class="btn" onclick="createCompositeService();" onkeydown="if (event.keyCode == 13) createCompositeService();">Create</div>
+					<div tabindex="3" class="btn" onclick="hidePopUp('pu-form-create');" onkeydown="if (event.keyCode == 13) hidePopUp('pu-form-create');">Cancel</div>
+				</div>
+			</div>
+		</form><!-- .create -->
+
+		<form id="pu-form-import" name="import" action="" enctype="multipart/form-data" method="POST" target="import-target">
+			<div class="box">
+				<input type="hidden" name="w" value="ocbrowser">
+				<div class="s-panel-alt">Services: Import</div>
+				<div class="form-row">
+					<label class="fieldname" for="service-to-import">Service File: </label>
+					<input tabindex="1" class="medium" type="file" name="service-to-import" id="service-to-import" accept=".zip, .vxml, .ccxml, .js">
+				</div>
+				<div><i>Accepted files by filename extension: zip, vxml, ccxml, and js</i></div>
+				<div class="form-row" id="message-import"></div>
+				<div class="buttons">
+					<div tabindex="2" class="btn" onclick="importZipFile();" onkeydown="if (event.keyCode == 13) importZipFile();">Import</div>
+					<div tabindex="3" class="btn" onclick="hidePopUp('pu-form-import');" onkeydown="if (event.keyCode == 13) hidePopUp('pu-form-import');">Cancel</div>
+				</div>
+			</div>
+			<iframe id="import-target" name="import-target" style="display:none;"></iframe>
+		</form><!-- import new service file -->
+
+		<form id="pu-service-rename">
+			<div class="box">
+				<div class="s-panel-alt">Service: Rename</div>
+				<div class="form-row">
+					<label class="fieldname" for="service-name" title="Unique service name">Service Name<strong class="required">*</strong>: </label>
+					<input tabindex="1" id="service-rename-name" class="large" type="text" name="service-name" data-id="">
+					<input type="text" style="display: none;">
+				</div>
+				<div class="form-row info">
+					<strong class="required">*</strong> indicates required field
+				</div>
+				<div class="form-row" id="message-rename"></div>
+				<div class="buttons">
+					<div class="btn" tabindex="2" onclick="renameServiceRequest();" onkeydown="if (event.keyCode == 13) renameServiceRequest();">Rename</div>
+					<div class="btn" tabindex="3" onclick="hidePopUp('pu-service-rename');" onkeydown="if (event.keyCode == 13) hidePopUp('pu-service-rename');">Cancel</div>
+				</div>
+			</div>
+		</form><!-- .create -->
+
+		<div id="pu-form-reload">
+	<header class="s-panel-alt">
+		<span class="r-nodes">Composite Service Reload</span>
+		<div id="reload-preloader"><img src="images/ajax-loader.gif" style="margin:0 4px;">Processing... </div>
+	</header>
+	<div id="wrapper-reload-items"></div>
+	<div id="reload-result"></div>
+	<div id="reloadControls" class="reload-controls">
+		<div tabindex="1" id="btnTnStart" class="btn" onclick="sce.deployment.start(1);" onkeydown="if (event.keyCode == 13) sce.deployment.start();" title="If at least one of selected service files cannot be reloaded, whole reload operation fails and no changes are applied">Transactional Reload</div>
+		<div tabindex="2" id="btnReloadStart" class="btn" title="Reload service files separately" onclick="sce.deployment.start(0);" onkeydown="if (event.keyCode == 13) sce.deployment.start(0);">Reload</div>
+		<div tabindex="3" id="btnReloadClose" class="btn" title="Close reload menu" onclick="sce.deployment.close();" onkeydown="if (event.keyCode == 13) sce.deployment.close();">Close</div>
+	</div>
+</div>	</div>
+
+</div><!-- .pop-ups -->
+
+<script type="text/javascript">
+	var BaseURL = 'index.php?w=ocbrowser',
+		requestURL = BaseURL + '&m=services&a=request&no_header_footer=1';
+
+	sce.deployment.requestURL = requestURL;
+
+	// ----- Main Pop-Up functions -----
+	function showPopUp(id){
+		$('tr-overlay').show();
+		$('pu-holder').show();
+		$(id).show();
+		if (id == 'pu-form-create' && $('service-name')) {
+			$('service-name').setProperty('value', '').focus();
+		}
+	}
+
+	function hidePopUp(id){
+		var form = $(id);
+		if (form.className == ''){
+			form.hide();
+			$('pu-holder').hide();
+			$('tr-overlay').hide();
+		}
+
+		if (id == 'pu-service-rename') {
+			$('service-rename-name').set('data-id', '').set('value', '');
+		}
+
+		if ($(id).getElement('.error')) {
+			$(id).getElement('.error')
+				.set('text','')
+				.removeClass('error');
+		}
+	}
+
+	function resetImportForm(){
+		$('pu-form-import').removeClass('processing');
+	}
+
+	function setPopupErrorMsg(elementId, errorMsg) {
+		$(elementId)
+			.set('class', 'error')
+			.set('html', errorMsg);
+	}
+
+	function getServiceNameValidationMessage(serviceName){
+		if (serviceName == '') return 'Service name can not be empty!';
+
+		var validSymbols = /^[a-zA-Z0-9_]+$/;
+		if (!validSymbols.test(serviceName)) return 'Service name can contain only alphanumeric characters or underscore!';
+
+		return '';
+	}
+
+	// ----- Secondary Pop-Up functions -----
+	function createCompositeService() {
+		var requestURL = 'index.php?w=ocbrowser';
+		requestURL += '&m=services&a=request&rop=create_service&no_header_footer=1';
+
+		new Request.JSONOC({
+			url: requestURL,
+			link: 'chain',
+			data: {
+				'name': $('service-name').get('value').trim()
+			},
+
+			onRequest: function(){
+				$('message-add')
+					.set('class', 'process')
+					.set('html', 'Adding &hellip;');
+			},
+
+			onSuccess: function(response){
+				if (response.errorMsg) {
+					setPopupErrorMsg('message-add', response.errorMsg);
+				} else {
+					$('message-add').empty();
+					openServiceDashboard(response.id);
+				}
+			},
+
+			onFailure: function(){
+				$('message-add').empty();
+			}
+		}).send();
+	}
+
+	function removeCompositeService(cServiceId, cServiceName){
+		if (confirm('Delete service "' + cServiceName + '"?')) {
+
+			// replace controls with preloader
+			var preloader = new Element('span',{
+				'class': 'preloader',
+				'id': 'preloader-' + cServiceId,
+				'html': '<img src="images/ajax-loader.gif" style="margin:0px 4px;"> removing...'
+			});
+			$('service-' + cServiceId).getElement('.cs-cmd').set('html', '');
+			preloader.inject($('service-' + cServiceId).getElement('.cs-cmd'), 'top');
+
+			var data = {
+				'cServiceId':cServiceId
+			};
+
+			new Request.JSONOC({
+				url:requestURL,
+				method:'post',
+				link: 'chain',
+				data:{
+					'rop':'remove_service',
+					'data': data
+				},
+				onSuccess: function (){
+					window.location.reload();
+				}
+			}).send();
+		}
+	}
+
+	function openServiceDashboard(serviceId) {
+		window.location = 'index.php?w=ocbrowser&m=services&a=service_files&cServiceId=' + serviceId;
+	}
+
+	function exportServiceFiles(id){
+		// init export ajax request
+		new Request.JSONOC({
+			url:requestURL,
+			method:'post',
+			link: 'chain',
+			data:{
+				'rop':'export_selection',
+				'data': {'serviceId': id}
+			},
+			onSuccess: function (response){
+				if (response.service) {
+					self.location.href = 'index.php?w=' + 'ocbrowser' + '&m=services&a=export_selection&service=' + response.service + '&no_header_footer=1';
+				}
+			}
+		}).send();
+	}
+
+	function exportServices(){
+		if (!$('btnExportServices').hasClass('disabled')) {
+			var servicesData = [];
+			$('btnExportServices').set('text', 'Preparing...');
+			$('btnExportServices').addClass('disabled');
+			$$('.cs-checkbox:checked').each(function(el){
+				servicesData.push({
+					"serviceID": el.get('data-id'),
+					"serviceName": el.get('data-name'),
+					"displayName": el.get('data-dispname')
+				});
+			});
+
+			// init export ajax request
+			new Request.JSONOC({
+				url:requestURL,
+				method:'post',
+				link: 'chain',
+				data:{
+					'rop':'export_services',
+					'data': servicesData
+				},
+				onSuccess: function (response){
+					$('btnExportServices').set('text', 'Export');
+					$('btnExportServices').removeClass('disabled');
+					if (response.path) {
+						self.location.href = 'index.php?w=' + 'ocbrowser' + '&m=services&a=export_selection&path=' + response.path + '&no_header_footer=1';
+					}
+				},
+
+				onFailure: function(response){
+					$('btnExportServices').set('text', 'Export');
+					$('btnExportServices').removeClass('disabled');
+				}
+			}).send();
+		}
+	}
+
+	function importZipFile(){
+		var
+			form = $('pu-form-import'),
+			input = $('service-to-import'),
+			file = input.value,
+			name = file.split('.'),
+			validFileTypes = ['ccxml', 'vxml', 'js', 'zip'],
+			ExtensionType = name.pop();
+
+		// collapse file name array
+		if (typeof name === 'object') {
+			name = String.from(name);
+			name = name.split("\\");
+			name = name.pop();
+		}
+
+		// validate and send
+		do {
+			// test if file is selected
+			if (file.length < 1) {
+				setPopupErrorMsg('message-import', 'Please select a file!');
+				break;
+			}
+
+			// check file type
+			if (!validFileTypes.contains(ExtensionType)) {
+				setPopupErrorMsg('message-import', 'Please select a file of accepted type!');
+				break;
+			}
+
+			// check filename validation message
+			var nameValidationMessage = getServiceNameValidationMessage(name);
+			if (nameValidationMessage != '') {
+				setPopupErrorMsg('message-import', nameValidationMessage);
+				return false;
+			}
+
+			// set service type
+			var type = ExtensionType == 'zip' ? 'archive' : 'file';
+			var loadConnectors = ExtensionType == 'vxml' || ExtensionType == 'zip' ? '&loadConnectors=1' : '';
+
+			if ((form.className == '') && confirm('Import selected file?')) {
+				// disable buttons
+				form.className = 'processing';
+				$('message-import').set('class', 'process').set('html', 'Importing. Please wait &hellip;');
+				form.action = 'index.php?w=ocbrowser&m=services&a=composite_service_import&returnPage=0&' +
+					'&fileName=' + name +
+					'&fileType=' + type +
+					loadConnectors +
+					'&no_header_footer=1';
+				form.submit();
+				hidePopUp('pu-form-import');
+			} else {
+				break;
+			}
+		} while (0);
+	}
+
+	function renameService(id){
+		$('service-rename-name')
+			.set('data-id', id)
+			.set('value', $('service-name-' + id).get('data-oldname').trim());
+		showPopUp('pu-service-rename');
+		$('service-rename-name').focus();
+	}
+
+	function renameServiceRequest(){
+		var
+			id = $('service-rename-name').get('data-id'),
+			name = $('service-rename-name').get('value').trim(),
+			oldName = $('service-name-' + id).get('data-oldname').trim();
+
+		if (name == oldName) {
+			setPopupErrorMsg('message-rename', 'Please provide name different than original "' + oldName + '".');
+		} else {
+			var requestURL = 'index.php?w=ocbrowser';
+			requestURL += '&m=services&a=request&rop=rename_service&no_header_footer=1';
+
+			new Request.JSONOC({
+				url: requestURL,
+				link: 'chain',
+				data: {
+					'id': id,
+					'name': name
+				},
+
+				onRequest: function(){
+					$('message-rename')
+						.set('class', 'process')
+						.set('html', 'Adding &hellip;');
+				},
+
+				onSuccess: function(response){
+					if (response.errorMsg) {
+						setPopupErrorMsg('message-rename', response.errorMsg);
+					} else {
+						var linkElemCopy = $('service-name-' + id).getElement('a').clone();
+
+						// insert new name
+						$('service-name-' + id).set('text', name);
+						$('service-name-' + id).set('data-oldname', name);
+
+						// insert new link element
+						linkElemCopy
+							.set('text', name)
+							.inject($('service-name-' + id), 'bottom')
+
+						$('message-rename').empty();
+						hidePopUp('pu-service-rename');
+					}
+				},
+
+				onFailure: function(){
+					$('message-rename').empty();
+				}
+			}).send();
+		}
+
+	}
+
+	function openService(url){
+		window.location = url;
+	}
+
+	// ----- cService functions -----
+	function toggleViewFiles(id){
+		$('service-' + id).toggleClass('expanded');
+		$$('.cs-' + id).toggleClass('hidden');
+	}
+
+	function toggleServices(){
+		if ($('toggleServices').checked){
+			$$('.cs-checkbox').set("checked", "checked");
+			$$('.btn-toggled').removeClass('disabled');
+		} else {
+			$$('.cs-checkbox').set("checked", "");
+			$$('.btn-toggled').addClass('disabled');
+		}
+	}
+
+	function checkboxOnChange(){
+
+		if ($$('.cs-checkbox:checked').length < $$('.cs-checkbox').length){
+			$('toggleServices').set('checked', '');
+		} else if ($$('.cs-checkbox:checked').length == $$('.cs-checkbox').length) {
+			$('toggleServices').set('checked', 'checked');
+		}
+
+		if ($$('.cs-checkbox:checked').length > 0){
+			$$('.btn-toggled').removeClass('disabled');
+		} else {
+			$$('.btn-toggled').addClass('disabled');
+		}
+	}
+
+	// ----- Service Adding Form Events -----
+	$('service-name').addEvents({
+		'keyup':function (e) {
+			if (e.key == 'enter') {
+				e.stop();
+				createCompositeService();
+			}
+		}
+	});
+
+	// ----- Services List Sort, Filter, Search
+	var sceListOptions = {
+		valueNames: ['cs-state', 'cs-name', 'cs-code', 'cs-owner', 'cs-lastmod'],
+		searchClass: 's-list-filter',
+		listClass: 's-list',
+		page: $$('.c-service').length + 1
+	};
+
+	// init List.js object
+	var sceList = new List('wrapper-services', sceListOptions);
+
+	// move focus on filter
+	$('s-filter-all').focus();
+
+	// custom implementation of stacking filters for list.js
+	var sceListExtend = {
+
+		sceServicesFilter: function(){
+			sceList.filter(function(item) {
+				var
+					match = [],
+					values = item.values(),
+					keys = {};
+
+				sceListOptions.valueNames.each(function(el){
+					// there is filter for the column and a valid value
+					if ($('filter-' + el) && sceList.sceFilterValidation(el)) {
+						if (sceList.noFiltersSet){ sceList.noFiltersSet = false; }
+						keys[el] = $('filter-' + el).get('value').trim();
+						keys[el] == '' || (values[el].contains(keys[el]) && keys[el] != '') ? match.push(1) : match.push(0)
+					}
+				});
+
+				return !match.contains(0);
+			});
+
+			// reset basic filter to remove conflicts with advanced filter fields
+			$('s-filter-all').set('value', '');
+
+			// keep user sort preference by re-sorting
+			sceList.sceListUseLastSort();
+		},
+
+		sceListUseLastSort: function(){
+			sceList.sort(sceList.lastSort.column, { order: sceList.lastSort.order });
+		},
+
+		// accepts filter element
+		sceFilterValidation: function(item){
+			switch (item) {
+				case 'cs-state':
+				case 'cs-owner':
+					return $('filter-' + item).get('value') !== '0';
+					break;
+				case 'cs-name':
+				case 'cs-code':
+					return $('filter-' + item).get('value') !== '';
+					break;
+				case 'cs-lastmod':
+					return $('filter-' + item).getNext('.s-list-filter').get('value') !== '';
+					break;
+				default:
+					return false;
+			}
+		},
+
+		toggleAdvancedFilter: function(){
+			if ($('s-filter-toggle').hasClass('show-more')) {
+				$('s-filter-toggle').removeClass('show-more');
+			} else {
+				$('s-filter-toggle').addClass('show-more');
+			}
+			$('s-list-filters').toggleClass('hidden');
+		},
+
+		resetAdvancedFilter: function(){
+			$$('input.s-list-filter').each(function(el){
+				el.setProperty('value', '');
+				el.set('value', '');
+			});
+			$$('select.s-list-filter').each(function(el){
+				el.set('value', '0');
+			});
+			sceList.filter();
+			sceList.search();
+			sceList.sceListUseLastSort();
+		}
+	};
+
+	// extend list.js with custom methods
+	sceList = Object.append(sceList, sceListExtend);
+
+	// sce list event handlers
+	sceList.on('updated', function(){
+		if (sceList.matchingItems.length) {
+			if ($('list-msg-nofiles')) {
+				$('list-msg-nofiles').destroy();
+			}
+		} else {
+			var noFilesMsgElem = new Element('tr', {
+				'id': 'list-msg-nofiles',
+				'html': '<td colspan="6">No services available.</td>'
+			});
+			noFilesMsgElem.inject($('wrapper-services').getElement('.s-list'), 'top');
+		}
+	});
+
+	sceList.on('searchComplete', function(){
+		sceList.sceListUseLastSort();
+
+	});
+
+	sceList.on('filterComplete', function(){
+		sceList.sceListUseLastSort();
+	});
+
+	sceList.on('sortComplete', function(){
+		var order = 0;
+		if ($('wrapper-services').getElement('.sort.asc')) {
+			order = 'asc';
+		} else if ($('wrapper-services').getElement('.sort.desc')) {
+			order = 'desc';
+		}
+
+		sceList.lastSort = {
+			column: order ? $('wrapper-services').getElement('.sort.' + order).getProperty('data-sort') : '',
+			order: order
+		};
+	});
+
+	// initial sort list
+	sceList.sort('cs-name', { order: 'asc' });
+
+	// prepare datepicker on advanced filter date modified input
+	new DatePicker('#filter-cs-lastmod', {
+		format: 'Y-m-d',
+		inputOutputFormat: 'Y-m-d',
+		allowEmpty : true,
+		onClose: function(){
+			$('filter-cs-lastmod').getNext('.s-list-filter').blur();
+			sceList.sceServicesFilter();
+		}
+	});
+
+	var options = { requestURL: requestURL };
+	var search = new sce.search('searchInServices', options);
+
+
+
+</script>
+<br>
+       </td>
+       <td class="txt" width="24">&nbsp;</td>
+     </tr>
+     </tbody></table>
+    </td>
+    <td height="100%" width="1" bgcolor="#602144"><img src="https://172.21.36.115/occontrolpanel/images//1.gif" width="1" height="1"></td>
+    </tr>
+		<tr><td height="1" width="100%" bgcolor="#602144" colspan="4">
+		<spacer type="block" width="1" height="1"></spacer></td></tr>
+   <tr valign="top" bgcolor="#ffffff" align="left">
+     <td colspan="4" class="txt">
+          <table border="0" width="100%" cellspacing="0" cellpadding="0">
+          <tbody><tr class="txt">
+            <td align="left"><font color="#999999">©&nbsp;Patented technology. Copyright 2005-2026 Opencode Systems Ltd. All rights reserved.</font>
+            </td>
+            <td align="right">&nbsp;<font color="#999999">version: 1.2.0
+</font></td>
+          </tr>
+          </tbody></table>
+     </td>
+   </tr>
+   <tr><td height="10" width="750" bgcolor="#ffffff" colspan="4"><spacer type="block" width="1" height="10"></spacer></td></tr>
+   </tbody></table>
+ 
+ 
+
+
+
+
+</body></html>
